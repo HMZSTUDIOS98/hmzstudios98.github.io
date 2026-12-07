@@ -1,0 +1,65 @@
+name: HMZSTUDIOS’a katılım başvurusu
+description: HMZSTUDIOS projelerine katkı sunmak için başvuru oluştur
+title: "[Katılım] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Başvurular herkese açık GitHub Issues olarak yayımlanır. E-posta, telefon, adres, okul bilgisi veya başka özel bilgi yazma. GitHub bu içeriği kendi hizmet politikalarına göre işler.
+  - type: dropdown
+    id: contribution_area
+    attributes:
+      label: Hangi alanda katkı sunmak istiyorsun?
+      options:
+        - Python / PyQt6
+        - C++ / Windows araçları
+        - Web sitesi / arayüz
+        - Grafik / görsel tasarım
+        - Test ve hata bildirimi
+        - Dokümantasyon / çeviri
+        - Video / içerik
+        - Başka bir alan
+    validations:
+      required: true
+  - type: textarea
+    id: contribution
+    attributes:
+      label: Ne üzerinde çalışmak veya nasıl katkı vermek istersin?
+      description: Proje ya da fikirden bahset; özel bilgilerini ekleme.
+      placeholder: Katkı sunmak istediğim alan...
+    validations:
+      required: true
+  - type: textarea
+    id: experience
+    attributes:
+      label: Deneyimin veya örnek çalışmaların (isteğe bağlı)
+      description: Yalnızca herkese açık paylaşmakta sakınca görmediğin bağlantıları ekle.
+      placeholder: GitHub profilin veya herkese açık örnek çalışma bağlantısı
+    validations:
+      required: false
+  - type: dropdown
+    id: availability
+    attributes:
+      label: Ne sıklıkta katkı sunabilirsin?
+      options:
+        - Ara sıra / boş zaman buldukça
+        - Haftada birkaç saat
+        - Düzenli olarak
+        - Henüz emin değilim
+    validations:
+      required: true
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Başka eklemek istediğin bir şey var mı?
+      description: Neden katılmak istediğini veya öğrenmek istediklerini paylaşabilirsin.
+    validations:
+      required: false
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Görünürlük ve gizlilik
+      options:
+        - label: Bu başvurunun GitHub Issues üzerinde herkese açık olabileceğini anladım ve kişisel/özel bilgi eklemedim.
+          required: true
