@@ -31,28 +31,34 @@
 <body>
   <a class="skip-link" href="#home">İçeriğe atla</a>
 
-  <header class="wrap top">
-    <a href="#home" aria-label="HMZSTUDIOS ana sayfa">
-      <img class="brand-logo" src="assets/hmzstudios-logo.webp" alt="HMZSTUDIOS logosu" width="800" height="447">
-    </a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Menüyü aç veya kapat">☰</button>
-    <nav class="nav" id="main-nav" aria-label="Ana gezinme">
-      <a href="#news">Haberler</a>
-      <a href="#about">Hakkında</a>
-      <a href="#channels">Kanallar</a>
-      <a href="#projects">Projeler</a>
-      <a class="join-link" href="#join">Bize katıl</a>
-    </nav>
+  <header class="site-header">
+    <div class="wrap top">
+      <a href="#home" aria-label="HMZSTUDIOS ana sayfa">
+        <img class="brand-logo" src="assets/hmzstudios-logo.webp" alt="HMZSTUDIOS logosu" width="800" height="447">
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Menüyü aç veya kapat">☰</button>
+      <nav class="nav" id="main-nav" aria-label="Ana gezinme">
+        <a href="#news">Haberler</a>
+        <a href="#about">Hakkında</a>
+        <a href="#channels">Kanallar</a>
+        <a href="#projects">Projeler</a>
+        <a class="join-link" href="#join">Bize katıl</a>
+      </nav>
+    </div>
   </header>
 
   <main id="home">
     <section class="wrap hero">
       <div>
-        <div class="eyebrow">Bağımsız yazılım stüdyosu</div>
+        <div class="eyebrow eyebrow-pill">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          Bağımsız yazılım stüdyosu
+        </div>
         <h1>İyi yazılım.<br><span>Biraz da karakter.</span></h1>
         <p class="lead">HMZSTUDIOS; masaüstü uygulamaları, dijital araçlar ve yaratıcı içerikler geliştirir. Geri bildirimi dinler, kullanıcı deneyimini her sürümde ileri taşırız.</p>
         <div class="actions">
           <a class="btn primary" href="#news">Son haberleri gör</a>
+          <a class="btn" href="#projects">Projeleri incele</a>
           <a class="btn" href="#channels">Kanalları keşfet</a>
         </div>
       </div>
@@ -63,7 +69,7 @@
       </div>
     </section>
 
-    <section class="section" id="news">
+    <section class="section section-alt" id="news">
       <div class="wrap">
         <div class="section-head">
           <div>
@@ -87,8 +93,10 @@
               <li>Cloudflare WARP kısayolu eklendi; DNS artık Windows ve kurulu VPN/DNS uygulamalarını kullanıyor.</li>
               <li>WebEngine kapanış sırası düzeltildi.</li>
             </ul>
-            <a class="btn primary" href="https://github.com/HMZSTUDIOS98/PyVoyager/releases/download/v0.2.0/PyVoyager-Setup-0.2.0.exe">Windows için indir ↗</a>
-            <a class="link" href="https://github.com/HMZSTUDIOS98/PyVoyager/releases/tag/v0.2.0" target="_blank" rel="noopener noreferrer">Tam sürüm notları ↗</a>
+            <div class="release-actions">
+              <a class="btn primary" href="https://github.com/HMZSTUDIOS98/PyVoyager/releases/download/v0.2.0/PyVoyager-Setup-0.2.0.exe">Windows için indir ↗</a>
+              <a class="link" href="https://github.com/HMZSTUDIOS98/PyVoyager/releases/tag/v0.2.0" target="_blank" rel="noopener noreferrer">Tam sürüm notları ↗</a>
+            </div>
           </article>
 
           <article class="release">
@@ -105,8 +113,10 @@
               <li>ISO temizleme profilleri, değişiklik önizlemesi ve yeni ISO üretimi.</li>
               <li>İsteğe bağlı Windows 11 optimizasyonu; OEM sürücülerini kullanıcı seçer.</li>
             </ul>
-            <a class="btn primary" href="https://github.com/HMZSTUDIOS98/HMZtoHDD/releases/download/v5.0.6485-alpha/HMZtoHDD-v5.0.6485-alpha-Setup.exe">Alpha sürümünü indir ↗</a>
-            <a class="link" href="https://github.com/HMZSTUDIOS98/HMZtoHDD/releases/tag/v5.0.6485-alpha" target="_blank" rel="noopener noreferrer">Tam sürüm notları ↗</a>
+            <div class="release-actions">
+              <a class="btn primary" href="https://github.com/HMZSTUDIOS98/HMZtoHDD/releases/download/v5.0.6485-alpha/HMZtoHDD-v5.0.6485-alpha-Setup.exe">Alpha sürümünü indir ↗</a>
+              <a class="link" href="https://github.com/HMZSTUDIOS98/HMZtoHDD/releases/tag/v5.0.6485-alpha" target="_blank" rel="noopener noreferrer">Tam sürüm notları ↗</a>
+            </div>
             <p class="release-summary release-note">Not: USB’den başlatılan klasik Windows Setup akışı bu sürümde yok. Uygulama içi güncellemenin uçtan uca doğrulaması henüz tamamlanmadı.</p>
           </article>
         </div>
@@ -131,7 +141,7 @@
       </div>
     </section>
 
-    <section class="section" id="channels">
+    <section class="section section-alt" id="channels">
       <div class="wrap">
         <div class="section-head">
           <div>
@@ -142,17 +152,23 @@
         </div>
         <div class="channels">
           <a class="channel" href="https://www.youtube.com/@HMZ2372" target="_blank" rel="noopener noreferrer">
-            <img class="channel-logo" src="assets/hmz2-logo.webp" alt="HMZ2 kanal logosu" width="512" height="512" loading="lazy">
+            <div class="channel-media">
+              <img class="channel-logo" src="assets/hmz2-logo.webp" alt="HMZ2 kanal logosu" width="512" height="512" loading="lazy">
+            </div>
             <span><strong>HMZ2</strong><small>Ana kanalımız · tüm ana duyurular ve içerikler</small></span>
             <span class="arrow">YouTube kanalını aç ↗</span>
           </a>
           <a class="channel" href="https://www.youtube.com/@hmzstudios98" target="_blank" rel="noopener noreferrer">
-            <img class="channel-logo" src="assets/hmzstudios-channel-logo.webp" alt="HMZSTUDIOS kanal logosu" width="512" height="300" loading="lazy">
+            <div class="channel-media">
+              <img class="channel-logo" src="assets/hmzstudios-channel-logo.webp" alt="HMZSTUDIOS kanal logosu" width="512" height="300" loading="lazy">
+            </div>
             <span><strong>HMZSTUDIOS</strong><small>HMZ2 ve HMZ4 kanallarının stüdyo çatısı</small></span>
             <span class="arrow">YouTube kanalını aç ↗</span>
           </a>
           <a class="channel" href="https://www.youtube.com/@hmz4593" target="_blank" rel="noopener noreferrer">
-            <img class="channel-logo" src="assets/hmz4-logo.webp" alt="HMZ4 kanal logosu" width="512" height="512" loading="lazy">
+            <div class="channel-media">
+              <img class="channel-logo" src="assets/hmz4-logo.webp" alt="HMZ4 kanal logosu" width="512" height="512" loading="lazy">
+            </div>
             <span><strong>HMZ4</strong><small>Tamamen BFDI hayranlarına adanmış kanal</small></span>
             <span class="arrow">YouTube kanalını aç ↗</span>
           </a>
@@ -175,6 +191,11 @@
             <span class="meta">Açık kaynak · Masaüstü</span>
             <h3>PyVoyager</h3>
             <p>Python, PyQt6 ve Qt WebEngine ile geliştirilen Windows masaüstü tarayıcısı.</p>
+            <div class="tech-tags">
+              <span>Python</span>
+              <span>PyQt6</span>
+              <span>Qt WebEngine</span>
+            </div>
             <a class="link" href="https://github.com/HMZSTUDIOS98/PyVoyager" target="_blank" rel="noopener noreferrer">PyVoyager deposu ↗</a>
           </article>
           <article class="card">
@@ -182,12 +203,20 @@
             <span class="meta">Windows aracı</span>
             <h3>HMZtoHDD</h3>
             <p>Windows kurulumu, ISO düzenleme ve çevrimdışı sistem özelleştirme aracı.</p>
+            <div class="tech-tags">
+              <span>Windows</span>
+              <span>ISO / DISM</span>
+            </div>
             <a class="link" href="https://github.com/HMZSTUDIOS98/HMZtoHDD" target="_blank" rel="noopener noreferrer">HMZtoHDD deposu ↗</a>
           </article>
           <article class="card">
             <span class="meta">Kaynak kodu</span>
             <h3>GitHub’da açık geliştirme</h3>
             <p>Projelerin kodunu incele, sorun bildir veya geliştirmeye katkı ver.</p>
+            <div class="tech-tags">
+              <span>GitHub</span>
+              <span>Açık Kaynak</span>
+            </div>
             <a class="link" href="https://github.com/HMZSTUDIOS98" target="_blank" rel="noopener noreferrer">Tüm depolar ↗</a>
           </article>
         </div>
@@ -208,7 +237,7 @@
       </div>
     </section>
 
-    <section class="section" id="humor">
+    <section class="section section-alt" id="humor">
       <div class="wrap">
         <div class="section-head">
           <div>
@@ -266,23 +295,52 @@
     </div>
   </footer>
 
+  <a class="to-top" href="#home" aria-label="Yukarı çık">↑</a>
+
   <script>
     (() => {
       const btn = document.querySelector('.nav-toggle');
       const nav = document.getElementById('main-nav');
-      if (!btn || !nav) return;
-      const close = () => {
-        nav.classList.remove('open');
-        btn.setAttribute('aria-expanded', 'false');
-      };
-      btn.addEventListener('click', () => {
-        const open = nav.classList.toggle('open');
-        btn.setAttribute('aria-expanded', String(open));
-      });
-      nav.querySelectorAll('a').forEach((a) => a.addEventListener('click', close));
-      document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape') close();
-      });
+      const toTop = document.querySelector('.to-top');
+
+      if (btn && nav) {
+        const close = () => {
+          nav.classList.remove('open');
+          btn.setAttribute('aria-expanded', 'false');
+        };
+        btn.addEventListener('click', () => {
+          const open = nav.classList.toggle('open');
+          btn.setAttribute('aria-expanded', String(open));
+        });
+        nav.querySelectorAll('a').forEach((a) => a.addEventListener('click', close));
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape') close();
+        });
+      }
+
+      if (nav && 'IntersectionObserver' in window) {
+        const links = [...nav.querySelectorAll('a[href^="#"]')];
+        const byId = new Map(links.map((a) => [a.getAttribute('href').slice(1), a]));
+        const obs = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            links.forEach((l) => l.classList.remove('active'));
+            const hit = byId.get(entry.target.id);
+            if (hit) hit.classList.add('active');
+          });
+        }, { rootMargin: '-35% 0px -55% 0px' });
+
+        byId.forEach((_, id) => {
+          const el = document.getElementById(id);
+          if (el) obs.observe(el);
+        });
+      }
+
+      if (toTop) {
+        const syncTop = () => toTop.classList.toggle('visible', window.scrollY > 420);
+        window.addEventListener('scroll', syncTop, { passive: true });
+        syncTop();
+      }
     })();
   </script>
 </body>
