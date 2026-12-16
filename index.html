@@ -1,15 +1,285 @@
 <!doctype html>
-<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#17131d"><link rel="icon" type="image/png" sizes="512x512" href="/favicon-hmzstudios.png?v=3"><meta name="description" content="HMZSTUDIOS: bağımsız yazılım projeleri, haberler, YouTube kanalları ve topluluğa katılım."><title>HMZSTUDIOS</title><style>
-:root{color-scheme:dark;--bg:#17131d;--surface:#211a29;--surface2:#2b2034;--ink:#faf5ff;--muted:#b8aabe;--line:#46364e;--purple:#c79be8;--pink:#f0a9c6;--gold:#f1cf85;--max:1160px}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:92px}body{margin:0;background:radial-gradient(ellipse at 78% 0,#392444 0,transparent 32%),var(--bg);color:var(--ink);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}.top{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand-logo{width:140px;height:68px;object-fit:contain}.nav{display:flex;gap:24px;align-items:center;color:var(--muted);font-size:13px}.nav a:hover,.link:hover{color:var(--gold)}.nav .join-link{color:#21182c;background:var(--gold);padding:9px 15px;border-radius:999px;font-weight:750}.hero{min-height:520px;display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center;padding:68px 0 78px}.eyebrow{color:var(--gold);font-size:11px;font-weight:750;letter-spacing:.17em;text-transform:uppercase}.hero h1{font-size:clamp(48px,7vw,82px);line-height:.99;letter-spacing:-.065em;margin:19px 0}.hero h1 span{color:var(--pink)}.lead{max-width:580px;font-size:17px;color:var(--muted)}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;padding:11px 16px;border:1px solid var(--line);border-radius:10px;font-weight:700;font-size:13px;transition:.18s}.btn:hover{transform:translateY(-2px);border-color:var(--purple)}.btn.primary{background:var(--gold);border-color:var(--gold);color:#21182c}.hero-art{height:350px;position:relative;display:grid;place-items:center;overflow:hidden;border:1px solid #574261;border-radius:26px;background:linear-gradient(145deg,#392943,#211a29)}.hero-art:before,.hero-art:after{content:"";position:absolute;width:290px;height:290px;border:1px solid #73577f;border-radius:50%}.hero-art:after{width:220px;height:220px;border-color:#62496e}.hero-logo{position:relative;z-index:1;width:min(74%,370px);max-height:210px;object-fit:contain}.tag{position:absolute;z-index:2;padding:7px 10px;border:1px solid var(--line);border-radius:999px;background:#201827;color:#e2d5eb;font-size:11px}.tag.a{left:8%;top:14%}.tag.b{right:8%;bottom:15%}.section{padding:78px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:28px;margin-bottom:28px}.section h2{font-size:clamp(32px,4.5vw,48px);line-height:1.05;letter-spacing:-.045em;margin:10px 0 0}.intro{max-width:460px;color:var(--muted);font-size:14px;margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{padding:24px;border:1px solid var(--line);border-radius:17px;background:linear-gradient(145deg,#241c2c,#1c1722);display:flex;flex-direction:column;min-height:230px}.card h3{font-size:19px;margin:15px 0 7px}.card p{font-size:13px;color:var(--muted);margin:0 0 20px}.card .link{margin-top:auto;color:#e7d6f1;font-size:12px;font-weight:750}.meta{color:var(--gold);font-size:10px;letter-spacing:.11em;text-transform:uppercase}.newsmark{font-size:12px;color:var(--pink);font-weight:700}.release-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.release{padding:26px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#241c2c,#1c1722);display:flex;flex-direction:column}.release-top{display:flex;justify-content:space-between;gap:12px;align-items:center}.release h3{font-size:23px;line-height:1.2;margin:19px 0 8px}.release-date{color:var(--muted);font-size:12px}.release-summary{color:var(--muted);font-size:13px;margin:0 0 18px}.release ul{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:10px}.release li{position:relative;padding-left:20px;color:#e6dbea;font-size:13px}.release li:before{content:"";position:absolute;left:0;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--pink)}.release .link{margin-top:auto;color:#e7d6f1;font-size:12px;font-weight:750}.release-badge{padding:5px 9px;border:1px solid #60496b;border-radius:999px;color:var(--pink);font-size:10px;font-weight:750;white-space:nowrap}.about-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:66px}.about-copy p{color:var(--muted);margin:0 0 15px}.values{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:25px}.value{padding:16px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}.value strong{display:block;color:var(--ink);font-size:13px;margin-bottom:4px}.channels{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.channel{padding:20px;border:1px solid var(--line);border-radius:17px;background:var(--surface);display:flex;flex-direction:column;align-items:flex-start;gap:12px;transition:.18s}.channel:hover{border-color:var(--pink);transform:translateY(-2px)}.channel-logo{width:100%;height:132px;object-fit:contain;border-radius:12px;background:#17131d}.channel strong{display:block;font-size:17px}.channel small{display:block;color:var(--muted);min-height:40px}.channel .arrow{margin-left:auto;color:var(--gold)}.join{display:grid;grid-template-columns:1fr auto;gap:26px;align-items:center;padding:32px;border:1px solid #654c70;border-radius:20px;background:linear-gradient(110deg,#33243b,#211a29)}.join h2{margin:8px 0 10px}.join p{max-width:730px;margin:0;color:var(--muted);font-size:14px}.join .btn{white-space:nowrap}.join-note{font-size:11px;color:#bdadc5;margin-top:12px}.jokes{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.joke,.quip{padding:20px;border:1px solid var(--line);border-radius:15px;background:var(--surface)}.joke blockquote{margin:0 0 10px;font-size:20px;font-weight:750;color:var(--pink)}.joke cite{font-style:normal;color:var(--muted);font-size:11px}.joke p{font-size:12px;color:var(--muted);margin:10px 0 0}.quips{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:12px}.quip{font-size:13px;color:#e6d7ed}.credit{font-size:11px;color:var(--muted);margin:18px 0 0}.privacy-box{padding:22px;border:1px solid #574261;border-radius:16px;background:rgba(43,32,52,.6)}.privacy-box h3{font-size:16px;margin:0 0 8px}.privacy-box p{font-size:13px;color:var(--muted);margin:0}.footer{padding:25px 0 36px;color:#a99bb0;font-size:11px}.foot{display:flex;justify-content:space-between;gap:18px;border-top:1px solid var(--line);padding-top:20px}.footlinks{display:flex;gap:18px}.footlinks a:hover{color:var(--gold)}@media(max-width:800px){.release-list{grid-template-columns:1fr}.nav{gap:12px;font-size:11px}.nav a:nth-child(2){display:none}.hero{grid-template-columns:1fr;gap:30px;padding:52px 0}.hero-art{height:280px}.section{padding:58px 0}.section-head,.about-grid{display:block}.intro{margin-top:14px}.about-copy{margin-top:20px}.cards,.channels{grid-template-columns:1fr}.values{grid-template-columns:1fr}.join{grid-template-columns:1fr;padding:24px}.jokes,.quips{grid-template-columns:1fr}.foot{flex-direction:column}}@media(max-width:480px){.wrap{width:calc(100% - 30px)}.brand-logo{width:110px}.nav{gap:10px}.nav a:nth-child(1){display:none}.hero h1{font-size:48px}}
-</style></head><body>
-<header class="wrap top"><a href="#home" aria-label="HMZSTUDIOS ana sayfa"><img class="brand-logo" src="HMZSTUDIOS-logo-transparent.png" alt="HMZSTUDIOS logosu"></a><nav class="nav" aria-label="Ana gezinme"><a href="#news">Haberler</a><a href="#about">Hakkında</a><a href="#channels">Kanallar</a><a href="#projects">Projeler</a><a class="join-link" href="#join">Bize katıl</a></nav></header>
-<main id="home"><section class="wrap hero"><div><div class="eyebrow">Bağımsız yazılım stüdyosu</div><h1>İyi yazılım.<br><span>Biraz da karakter.</span></h1><p class="lead">HMZSTUDIOS; masaüstü uygulamaları, dijital araçlar ve yaratıcı içerikler geliştirir. Geri bildirimi dinler, kullanıcı deneyimini her sürümde ileri taşırız.</p><div class="actions"><a class="btn primary" href="#news">Son haberleri gör</a><a class="btn" href="#channels">Kanalları keşfet</a></div></div><div class="hero-art"><span class="tag a">Bağımsız üretim</span><img class="hero-logo" src="HMZSTUDIOS-logo-transparent.png" alt="HMZSTUDIOS"><span class="tag b">Kullanıcı odaklı</span></div></section>
-<section class="section" id="news"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Sürüm notları</div><h2>Uygulama güncellemeleri</h2></div><p class="intro">Uygulamalarımızın en son sürümleri, öne çıkan değişiklikler ve indirme bağlantıları. Ayrıntılı notlar GitHub Releases sayfasında.</p></div><div class="release-list"><article class="release"><div class="release-top"><span class="meta">PyVoyager · Windows x64</span><span class="release-badge">Kararlı sürüm</span></div><h3>PyVoyager 0.2.0</h3><time class="release-date" datetime="2026-12-14">14 Aralık 2026</time><p class="release-summary">Sekmeler ve yer imleri yenilendi; ağ ve kararlılık iyileştirmeleri geldi.</p><ul><li>Sekmeleri sabitleme, sürükleyerek sıralama ve yeni sekme düğmesi eklendi.</li><li>Yer imleri içe/dışa aktarılabiliyor; ayarlar ve indirme panelleri güncellendi.</li><li>Cloudflare WARP kısayolu eklendi; DNS artık Windows ve kurulu VPN/DNS uygulamalarını kullanıyor.</li><li>WebEngine kapanış sırası düzeltildi.</li></ul><a class="btn primary" href="https://github.com/HMZSTUDIOS98/PyVoyager/releases/download/v0.2.0/PyVoyager-Setup-0.2.0.exe">Windows için indir ↗</a><a class="link" href="https://github.com/HMZSTUDIOS98/PyVoyager/releases/tag/v0.2.0" target="_blank" rel="noopener noreferrer">Tam sürüm notları ↗</a></article><article class="release"><div class="release-top"><span class="meta">HMZtoHDD · Windows</span><span class="release-badge">Alpha</span></div><h3>NT 5.0 Build 6485</h3><time class="release-date" datetime="2026-12-04">4 Aralık 2026</time><p class="release-summary">Disk kurulumu, Windows bakımı ve ISO düzenleme araçları genişletildi.</p><ul><li>Windows imajını doğrudan HDD/SSD’ye uygulama ve isteğe bağlı katılımsız ilk kurulum.</li><li>Çalışan ve çevrimdışı Windows için güncelleme akışları, DISM ve SFC onarımı.</li><li>ISO temizleme profilleri, değişiklik önizlemesi ve yeni ISO üretimi.</li><li>İsteğe bağlı Windows 11 optimizasyonu; OEM sürücülerini kullanıcı seçer.</li></ul><a class="btn primary" href="https://github.com/HMZSTUDIOS98/HMZtoHDD/releases/download/v5.0.6485-alpha/HMZtoHDD-v5.0.6485-alpha-Setup.exe">Alpha sürümünü indir ↗</a><a class="link" href="https://github.com/HMZSTUDIOS98/HMZtoHDD/releases/tag/v5.0.6485-alpha" target="_blank" rel="noopener noreferrer">Tam sürüm notları ↗</a><p class="release-summary" style="margin-top:12px">Not: USB’den başlatılan klasik Windows Setup akışı bu sürümde yok. Uygulama içi güncellemenin uçtan uca doğrulaması henüz tamamlanmadı.</p></article></div></div></section>
-<section class="section" id="about"><div class="wrap about-grid"><div><div class="eyebrow">Hakkında</div><h2>Merakla başlar.<br>Geri bildirimle gelişir.</h2></div><div class="about-copy"><p>HMZSTUDIOS bağımsız bir yazılım ve içerik stüdyosudur. Kullanışlı masaüstü uygulamaları ve yaratıcı projeler üretirken açıklığa, erişilebilirliğe ve kullanıcı memnuniyetine önem veririz.</p><p>Geliştirmeyi mümkün olduğunda açık yürütür, sorunları ciddiye alır ve kullanıcı geri bildirimlerini ürünleri iyileştirmek için kullanırız. Bu web sitesine analiz veya reklam takipçisi eklemiyoruz.</p><div class="values"><div class="value"><strong>Kullanıcı odaklı</strong>Gerçek ihtiyaçlara göre gelişir.</div><div class="value"><strong>Açık geliştirme</strong>Kaynak ve notlar GitHub’da.</div><div class="value"><strong>Gizliliğe özen</strong>Gereksiz veri toplamaktan kaçınırız.</div></div></div></div></section>
-<section class="section" id="channels"><div class="wrap"><div class="section-head"><div><div class="eyebrow">İzle ve takip et</div><h2>YouTube kanalları</h2></div><p class="intro">HMZ2 ana kanalımızdır. HMZSTUDIOS, HMZ2 ve HMZ4’ün çatısıdır. HMZ4 ise tamamen BFDI hayranlarına adanmış kanaldır.</p></div><div class="channels"><a class="channel" href="https://www.youtube.com/@HMZ2372" target="_blank" rel="noopener noreferrer"><img class="channel-logo" src="logo4_26_141727.png" alt="HMZ2 kanal logosu"><span><strong>HMZ2</strong><small>Ana kanalımız · tüm ana duyurular ve içerikler</small></span><span class="arrow">YouTube kanalını aç ↗</span></a><a class="channel" href="https://www.youtube.com/@hmzstudios98" target="_blank" rel="noopener noreferrer"><img class="channel-logo" src="logo7_6_19016.png" alt="HMZSTUDIOS kanal logosu"><span><strong>HMZSTUDIOS</strong><small>HMZ2 ve HMZ4 kanallarının stüdyo çatısı</small></span><span class="arrow">YouTube kanalını aç ↗</span></a><a class="channel" href="https://www.youtube.com/@hmz4593" target="_blank" rel="noopener noreferrer"><img class="channel-logo" src="logo5_15_174259.png" alt="HMZ4 kanal logosu"><span><strong>HMZ4</strong><small>Tamamen BFDI hayranlarına adanmış kanal</small></span><span class="arrow">YouTube kanalını aç ↗</span></a></div></div></section>
-<section class="section" id="projects"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Üzerinde çalıştıklarımız</div><h2>Projeler</h2></div><p class="intro">Açık kaynak, proje notları ve yayımlanan sürümler için depolara uğra.</p></div><div class="cards"><article class="card"><img src="PyVoyager-Logo.png" alt="PyVoyager simgesi" style="width:52px;height:52px;object-fit:cover;border-radius:14px"><span class="meta" style="margin-top:15px">Açık kaynak · Masaüstü</span><h3>PyVoyager</h3><p>Python, PyQt6 ve Qt WebEngine ile geliştirilen Windows masaüstü tarayıcısı.</p><a class="link" href="https://github.com/HMZSTUDIOS98/PyVoyager" target="_blank" rel="noopener noreferrer">PyVoyager deposu ↗</a></article><article class="card"><img src="logo.png" alt="HMZtoHDD simgesi" style="width:52px;height:52px;object-fit:cover;border-radius:14px"><span class="meta" style="margin-top:15px">Windows aracı</span><h3>HMZtoHDD</h3><p>Windows kurulumu, ISO düzenleme ve çevrimdışı sistem özelleştirme aracı.</p><a class="link" href="https://github.com/HMZSTUDIOS98/HMZtoHDD" target="_blank" rel="noopener noreferrer">HMZtoHDD deposu ↗</a></article><article class="card"><span class="meta">Kaynak kodu</span><h3>GitHub’da açık geliştirme</h3><p>Projelerin kodunu incele, sorun bildir veya geliştirmeye katkı ver.</p><a class="link" href="https://github.com/HMZSTUDIOS98" target="_blank" rel="noopener noreferrer">Tüm depolar ↗</a></article></div></div></section>
-<section class="section" id="join"><div class="wrap"><div class="join"><div><div class="eyebrow">Topluluğa katıl</div><h2>Birlikte üretelim.</h2><p>Kod, tasarım, test, dokümantasyon veya içerik alanında katkı vermek isteyen herkese açığız. Başvuruda hangi alanda katkı sunmak istediğini, ilgili deneyimini veya örnek çalışmalarını ve ne sıklıkta katkı verebileceğini soruyoruz. Önceden deneyim şart değil; merak ve iletişim önemli.</p><div class="join-note">Başvurular GitHub Issues üzerinden herkese açık yayımlanır. E-posta, telefon, adres veya başka özel bilgi paylaşma.</div></div><a class="btn primary" href="https://github.com/HMZSTUDIOS98/hmzstudios98.github.io/issues/new?template=join.yml" target="_blank" rel="noopener noreferrer">Katılım başvurusu ↗</a></div></div></section>
-<section class="section" id="humor"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Kısa bir mola</div><h2>Mizah köşesi</h2></div><p class="intro">Sevdiğimiz serilere küçük selamlar ve bizim taraftan birkaç yazılım şakası.</p></div><div class="jokes"><article class="joke"><blockquote>“Yoylecake!”</blockquote><cite>Bubble · BFDI · <a href="https://www.youtube.com/@BFDI" target="_blank" rel="noopener noreferrer">Jacknjellify</a></cite><p>BFDI evrenine kısa bir hayran selamı.</p></article><article class="joke"><blockquote>“Tiky Abiğ~!”</blockquote><cite>DS_187 kanalına hayran selamı · <a href="https://www.youtube.com/@DS_187" target="_blank" rel="noopener noreferrer">YouTube kanalı</a></cite><p>Kısa ifade, büyük kanal enerjisi.</p></article></div><div class="quips"><div class="quip">Hata bulundu. Şimdi düzeltmeye onu ikna etmeye çalışıyoruz.</div><div class="quip">Güncelleme notu: birkaç pürüz gitti; biri hâlâ saklambaç oynuyor.</div></div><p class="credit">BFDI ve DS_187 HMZSTUDIOS’a ait değildir. Kısa alıntılar ilgili eser sahiplerine aittir; bu bölüm hayran göndermesidir.</p></div></section>
-<section class="section" id="privacy"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Gizlilik yaklaşımımız</div><h2>Güven, ürünün parçası.</h2></div><p class="intro">Veri davranışını açıkça anlatmaya önem veririz.</p></div><div class="privacy-box"><h3>Bu siteye analiz veya reklam takipçisi eklemiyoruz.</h3><p>HMZSTUDIOS bu site üzerinden kişisel verileri kasıtlı olarak toplamaz veya işlemez. Site GitHub Pages üzerinde barındırılır; GitHub, barındırma ve güvenlik amacıyla standart teknik bilgileri kendi politikalarına göre işleyebilir. Yazılımlarımızdaki özellikler veya üçüncü taraf hizmetleri farklı veri davranışlarına yol açarsa bunu ilgili projenin belgelerinde açıklarız. Katılım başvuruları GitHub Issues üzerinden gönderilir; gönderilen başvurular herkese açık olabilir ve GitHub tarafından kendi politikalarına göre işlenir.</p></div></div></section></main>
-<footer class="wrap footer"><div class="foot"><span>© 2026 HMZSTUDIOS · Bağımsız yazılım ve içerik projeleri</span><div class="footlinks"><a href="#news">Haberler</a><a href="#channels">Kanallar</a><a href="#privacy">Gizlilik</a><a href="https://github.com/HMZSTUDIOS98" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div></footer></body></html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#17131d">
+  <title>HMZSTUDIOS</title>
+  <meta name="description" content="HMZSTUDIOS: bağımsız yazılım projeleri, haberler, YouTube kanalları ve topluluğa katılım.">
+  <link rel="canonical" href="https://hmzstudios98.github.io/">
+  <link rel="icon" type="image/png" sizes="512x512" href="/favicon-hmzstudios.png?v=3">
 
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:site_name" content="HMZSTUDIOS">
+  <meta property="og:title" content="HMZSTUDIOS — Bağımsız Yazılım ve İçerik Stüdyosu">
+  <meta property="og:description" content="HMZSTUDIOS: bağımsız yazılım projeleri, haberler, YouTube kanalları ve topluluğa katılım.">
+  <meta property="og:url" content="https://hmzstudios98.github.io/">
+  <meta property="og:image" content="https://hmzstudios98.github.io/HMZSTUDIOS-logo-transparent.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="HMZSTUDIOS — Bağımsız Yazılım ve İçerik Stüdyosu">
+  <meta name="twitter:description" content="HMZSTUDIOS: bağımsız yazılım projeleri, haberler, YouTube kanalları ve topluluğa katılım.">
+  <meta name="twitter:image" content="https://hmzstudios98.github.io/HMZSTUDIOS-logo-transparent.png">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#home">İçeriğe atla</a>
+
+  <header class="wrap top">
+    <a href="#home" aria-label="HMZSTUDIOS ana sayfa">
+      <img class="brand-logo" src="assets/hmzstudios-logo.webp" alt="HMZSTUDIOS logosu" width="800" height="447">
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Menüyü aç veya kapat">☰</button>
+    <nav class="nav" id="main-nav" aria-label="Ana gezinme">
+      <a href="#news">Haberler</a>
+      <a href="#about">Hakkında</a>
+      <a href="#channels">Kanallar</a>
+      <a href="#projects">Projeler</a>
+      <a class="join-link" href="#join">Bize katıl</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="wrap hero">
+      <div>
+        <div class="eyebrow">Bağımsız yazılım stüdyosu</div>
+        <h1>İyi yazılım.<br><span>Biraz da karakter.</span></h1>
+        <p class="lead">HMZSTUDIOS; masaüstü uygulamaları, dijital araçlar ve yaratıcı içerikler geliştirir. Geri bildirimi dinler, kullanıcı deneyimini her sürümde ileri taşırız.</p>
+        <div class="actions">
+          <a class="btn primary" href="#news">Son haberleri gör</a>
+          <a class="btn" href="#channels">Kanalları keşfet</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <span class="tag a">Bağımsız üretim</span>
+        <img class="hero-logo" src="assets/hmzstudios-logo.webp" alt="HMZSTUDIOS" width="800" height="447">
+        <span class="tag b">Kullanıcı odaklı</span>
+      </div>
+    </section>
+
+    <section class="section" id="news">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Sürüm notları</div>
+            <h2>Uygulama güncellemeleri</h2>
+          </div>
+          <p class="intro">Uygulamalarımızın en son sürümleri, öne çıkan değişiklikler ve indirme bağlantıları. Ayrıntılı notlar GitHub Releases sayfasında.</p>
+        </div>
+        <div class="release-list">
+          <article class="release">
+            <div class="release-top">
+              <span class="meta">PyVoyager · Windows x64</span>
+              <span class="release-badge">Kararlı sürüm</span>
+            </div>
+            <h3>PyVoyager 0.2.0</h3>
+            <time class="release-date" datetime="2026-12-14">14 Aralık 2026</time>
+            <p class="release-summary">Sekmeler ve yer imleri yenilendi; ağ ve kararlılık iyileştirmeleri geldi.</p>
+            <ul>
+              <li>Sekmeleri sabitleme, sürükleyerek sıralama ve yeni sekme düğmesi eklendi.</li>
+              <li>Yer imleri içe/dışa aktarılabiliyor; ayarlar ve indirme panelleri güncellendi.</li>
+              <li>Cloudflare WARP kısayolu eklendi; DNS artık Windows ve kurulu VPN/DNS uygulamalarını kullanıyor.</li>
+              <li>WebEngine kapanış sırası düzeltildi.</li>
+            </ul>
+            <a class="btn primary" href="https://github.com/HMZSTUDIOS98/PyVoyager/releases/download/v0.2.0/PyVoyager-Setup-0.2.0.exe">Windows için indir ↗</a>
+            <a class="link" href="https://github.com/HMZSTUDIOS98/PyVoyager/releases/tag/v0.2.0" target="_blank" rel="noopener noreferrer">Tam sürüm notları ↗</a>
+          </article>
+
+          <article class="release">
+            <div class="release-top">
+              <span class="meta">HMZtoHDD · Windows</span>
+              <span class="release-badge">Alpha</span>
+            </div>
+            <h3>NT 5.0 Build 6485</h3>
+            <time class="release-date" datetime="2026-12-04">4 Aralık 2026</time>
+            <p class="release-summary">Disk kurulumu, Windows bakımı ve ISO düzenleme araçları genişletildi.</p>
+            <ul>
+              <li>Windows imajını doğrudan HDD/SSD’ye uygulama ve isteğe bağlı katılımsız ilk kurulum.</li>
+              <li>Çalışan ve çevrimdışı Windows için güncelleme akışları, DISM ve SFC onarımı.</li>
+              <li>ISO temizleme profilleri, değişiklik önizlemesi ve yeni ISO üretimi.</li>
+              <li>İsteğe bağlı Windows 11 optimizasyonu; OEM sürücülerini kullanıcı seçer.</li>
+            </ul>
+            <a class="btn primary" href="https://github.com/HMZSTUDIOS98/HMZtoHDD/releases/download/v5.0.6485-alpha/HMZtoHDD-v5.0.6485-alpha-Setup.exe">Alpha sürümünü indir ↗</a>
+            <a class="link" href="https://github.com/HMZSTUDIOS98/HMZtoHDD/releases/tag/v5.0.6485-alpha" target="_blank" rel="noopener noreferrer">Tam sürüm notları ↗</a>
+            <p class="release-summary release-note">Not: USB’den başlatılan klasik Windows Setup akışı bu sürümde yok. Uygulama içi güncellemenin uçtan uca doğrulaması henüz tamamlanmadı.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="wrap about-grid">
+        <div>
+          <div class="eyebrow">Hakkında</div>
+          <h2>Merakla başlar.<br>Geri bildirimle gelişir.</h2>
+        </div>
+        <div class="about-copy">
+          <p>HMZSTUDIOS bağımsız bir yazılım ve içerik stüdyosudur. Kullanışlı masaüstü uygulamaları ve yaratıcı projeler üretirken açıklığa, erişilebilirliğe ve kullanıcı memnuniyetine önem veririz.</p>
+          <p>Geliştirmeyi mümkün olduğunda açık yürütür, sorunları ciddiye alır ve kullanıcı geri bildirimlerini ürünleri iyileştirmek için kullanırız. Bu web sitesine analiz veya reklam takipçisi eklemiyoruz.</p>
+          <div class="values">
+            <div class="value"><strong>Kullanıcı odaklı</strong>Gerçek ihtiyaçlara göre gelişir.</div>
+            <div class="value"><strong>Açık geliştirme</strong>Kaynak ve notlar GitHub’da.</div>
+            <div class="value"><strong>Gizliliğe özen</strong>Gereksiz veri toplamaktan kaçınırız.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="channels">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">İzle ve takip et</div>
+            <h2>YouTube kanalları</h2>
+          </div>
+          <p class="intro">HMZ2 ana kanalımızdır. HMZSTUDIOS, HMZ2 ve HMZ4’ün çatısıdır. HMZ4 ise tamamen BFDI hayranlarına adanmış kanaldır.</p>
+        </div>
+        <div class="channels">
+          <a class="channel" href="https://www.youtube.com/@HMZ2372" target="_blank" rel="noopener noreferrer">
+            <img class="channel-logo" src="assets/hmz2-logo.webp" alt="HMZ2 kanal logosu" width="512" height="512" loading="lazy">
+            <span><strong>HMZ2</strong><small>Ana kanalımız · tüm ana duyurular ve içerikler</small></span>
+            <span class="arrow">YouTube kanalını aç ↗</span>
+          </a>
+          <a class="channel" href="https://www.youtube.com/@hmzstudios98" target="_blank" rel="noopener noreferrer">
+            <img class="channel-logo" src="assets/hmzstudios-channel-logo.webp" alt="HMZSTUDIOS kanal logosu" width="512" height="300" loading="lazy">
+            <span><strong>HMZSTUDIOS</strong><small>HMZ2 ve HMZ4 kanallarının stüdyo çatısı</small></span>
+            <span class="arrow">YouTube kanalını aç ↗</span>
+          </a>
+          <a class="channel" href="https://www.youtube.com/@hmz4593" target="_blank" rel="noopener noreferrer">
+            <img class="channel-logo" src="assets/hmz4-logo.webp" alt="HMZ4 kanal logosu" width="512" height="512" loading="lazy">
+            <span><strong>HMZ4</strong><small>Tamamen BFDI hayranlarına adanmış kanal</small></span>
+            <span class="arrow">YouTube kanalını aç ↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Üzerinde çalıştıklarımız</div>
+            <h2>Projeler</h2>
+          </div>
+          <p class="intro">Açık kaynak, proje notları ve yayımlanan sürümler için depolara uğra.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <img class="card-icon" src="assets/pyvoyager-logo.webp" alt="PyVoyager simgesi" width="256" height="256" loading="lazy">
+            <span class="meta">Açık kaynak · Masaüstü</span>
+            <h3>PyVoyager</h3>
+            <p>Python, PyQt6 ve Qt WebEngine ile geliştirilen Windows masaüstü tarayıcısı.</p>
+            <a class="link" href="https://github.com/HMZSTUDIOS98/PyVoyager" target="_blank" rel="noopener noreferrer">PyVoyager deposu ↗</a>
+          </article>
+          <article class="card">
+            <img class="card-icon" src="assets/hmztohdd-logo.webp" alt="HMZtoHDD simgesi" width="256" height="256" loading="lazy">
+            <span class="meta">Windows aracı</span>
+            <h3>HMZtoHDD</h3>
+            <p>Windows kurulumu, ISO düzenleme ve çevrimdışı sistem özelleştirme aracı.</p>
+            <a class="link" href="https://github.com/HMZSTUDIOS98/HMZtoHDD" target="_blank" rel="noopener noreferrer">HMZtoHDD deposu ↗</a>
+          </article>
+          <article class="card">
+            <span class="meta">Kaynak kodu</span>
+            <h3>GitHub’da açık geliştirme</h3>
+            <p>Projelerin kodunu incele, sorun bildir veya geliştirmeye katkı ver.</p>
+            <a class="link" href="https://github.com/HMZSTUDIOS98" target="_blank" rel="noopener noreferrer">Tüm depolar ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="join">
+      <div class="wrap">
+        <div class="join">
+          <div>
+            <div class="eyebrow">Topluluğa katıl</div>
+            <h2>Birlikte üretelim.</h2>
+            <p>Kod, tasarım, test, dokümantasyon veya içerik alanında katkı vermek isteyen herkese açığız. Başvuruda hangi alanda katkı sunmak istediğini, ilgili deneyimini veya örnek çalışmalarını ve ne sıklıkta katkı verebileceğini soruyoruz. Önceden deneyim şart değil; merak ve iletişim önemli.</p>
+            <div class="join-note">Başvurular GitHub Issues üzerinden herkese açık yayımlanır. E-posta, telefon, adres veya başka özel bilgi paylaşma.</div>
+          </div>
+          <a class="btn primary" href="https://github.com/HMZSTUDIOS98/hmzstudios98.github.io/issues/new?template=join.yml" target="_blank" rel="noopener noreferrer">Katılım başvurusu ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="humor">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Kısa bir mola</div>
+            <h2>Mizah köşesi</h2>
+          </div>
+          <p class="intro">Sevdiğimiz serilere küçük selamlar ve bizim taraftan birkaç yazılım şakası.</p>
+        </div>
+        <div class="jokes">
+          <article class="joke">
+            <blockquote>“Yoylecake!”</blockquote>
+            <cite>Bubble · BFDI · <a href="https://www.youtube.com/@BFDI" target="_blank" rel="noopener noreferrer">Jacknjellify</a></cite>
+            <p>BFDI evrenine kısa bir hayran selamı.</p>
+          </article>
+          <article class="joke">
+            <blockquote>“Tiky Abiğ~!”</blockquote>
+            <cite>DS_187 kanalına hayran selamı · <a href="https://www.youtube.com/@DS_187" target="_blank" rel="noopener noreferrer">YouTube kanalı</a></cite>
+            <p>Kısa ifade, büyük kanal enerjisi.</p>
+          </article>
+        </div>
+        <div class="quips">
+          <div class="quip">Hata bulundu. Şimdi düzeltmeye onu ikna etmeye çalışıyoruz.</div>
+          <div class="quip">Güncelleme notu: birkaç pürüz gitti; biri hâlâ saklambaç oynuyor.</div>
+        </div>
+        <p class="credit">BFDI ve DS_187 HMZSTUDIOS’a ait değildir. Kısa alıntılar ilgili eser sahiplerine aittir; bu bölüm hayran göndermesidir.</p>
+      </div>
+    </section>
+
+    <section class="section" id="privacy">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Gizlilik yaklaşımımız</div>
+            <h2>Güven, ürünün parçası.</h2>
+          </div>
+          <p class="intro">Veri davranışını açıkça anlatmaya önem veririz.</p>
+        </div>
+        <div class="privacy-box">
+          <h3>Bu siteye analiz veya reklam takipçisi eklemiyoruz.</h3>
+          <p>HMZSTUDIOS bu site üzerinden kişisel verileri kasıtlı olarak toplamaz veya işlemez. Site GitHub Pages üzerinde barındırılır; GitHub, barındırma ve güvenlik amacıyla standart teknik bilgileri kendi politikalarına göre işleyebilir. Yazılımlarımızdaki özellikler veya üçüncü taraf hizmetleri farklı veri davranışlarına yol açarsa bunu ilgili projenin belgelerinde açıklarız. Katılım başvuruları GitHub Issues üzerinden gönderilir; gönderilen başvurular herkese açık olabilir ve GitHub tarafından kendi politikalarına göre işlenir.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <div class="foot">
+      <span>© 2026 HMZSTUDIOS · Bağımsız yazılım ve içerik projeleri</span>
+      <div class="footlinks">
+        <a href="#news">Haberler</a>
+        <a href="#channels">Kanallar</a>
+        <a href="#privacy">Gizlilik</a>
+        <a href="https://github.com/HMZSTUDIOS98" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const btn = document.querySelector('.nav-toggle');
+      const nav = document.getElementById('main-nav');
+      if (!btn || !nav) return;
+      const close = () => {
+        nav.classList.remove('open');
+        btn.setAttribute('aria-expanded', 'false');
+      };
+      btn.addEventListener('click', () => {
+        const open = nav.classList.toggle('open');
+        btn.setAttribute('aria-expanded', String(open));
+      });
+      nav.querySelectorAll('a').forEach((a) => a.addEventListener('click', close));
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') close();
+      });
+    })();
+  </script>
+</body>
+</html>
