@@ -1,4 +1,19 @@
 (() => {
+  const intro = document.getElementById('studio-intro');
+  if (intro && typeof intro.showModal === 'function') {
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const key = 'hmz-studio-intro-seen';
+    let seen = false;
+    try { seen = sessionStorage.getItem(key) === '1'; } catch (error) {}
+    if (!seen && !reducedMotion.matches) {
+      intro.showModal();
+      try { sessionStorage.setItem(key, '1'); } catch (error) {}
+      const timer = window.setTimeout(() => intro.close(), 5000);
+      intro.querySelector('.intro-skip').addEventListener('click', () => intro.close());
+      intro.addEventListener('close', () => window.clearTimeout(timer), { once: true });
+    }
+  }
+
   // 1. Mobile Nav & Active Link
   const btn = document.querySelector('.nav-toggle');
   const nav = document.getElementById('main-nav');
