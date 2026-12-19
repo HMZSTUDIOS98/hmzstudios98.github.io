@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#040407">
-  <title>HMZSTUDIOS · Forsaken Spawn × Pibby</title>
+  <meta name="theme-color" content="#17131d">
+  <title>HMZSTUDIOS</title>
   <meta name="description" content="HMZSTUDIOS: bağımsız yazılım projeleri, haberler, YouTube kanalları ve topluluğa katılım.">
   <link rel="canonical" href="https://hmzstudios98.github.io/">
   <link rel="icon" href="favicon.ico?v=4" sizes="any">
@@ -26,33 +26,11 @@
   <meta name="twitter:description" content="HMZSTUDIOS: bağımsız yazılım projeleri, haberler, YouTube kanalları ve topluluğa katılım.">
   <meta name="twitter:image" content="https://hmzstudios98.github.io/HMZSTUDIOS-logo-transparent.png">
 
-  <script>
-    (() => {
-      const k = 'hmz_spawn_seen';
-      let seen = false;
-      try { seen = sessionStorage.getItem(k) === '1'; } catch (e) {}
-      if (seen) document.documentElement.classList.add('intro-skip');
-      else { try { sessionStorage.setItem(k, '1'); } catch (e) {} }
-    })();
-  </script>
-  <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <canvas id="pibby-canvas" aria-hidden="true"></canvas>
-  <div class="scanlines" aria-hidden="true"></div>
-  <div class="corruption-goo top-left" aria-hidden="true"></div>
-  <div class="corruption-goo bottom-right" aria-hidden="true"></div>
 
-  <div class="spawn-intro" id="spawn-intro" role="dialog" aria-label="HMZSTUDIOS Forsaken Spawn İhlali">
-    <div class="spawn-stage">
-      <img class="spawn-emblem" src="assets/forsaken-spawn.webp" alt="Forsaken Spawn" width="112" height="112">
-      <span class="spawn-badge">SOURCE ZERO // PIBBY BREACH</span>
-      <h2 class="spawn-title glitch-text" data-text="HMZSTUDIOS SPAWNED">HMZSTUDIOS SPAWNED</h2>
-      <button class="spawn-skip" id="spawn-skip" type="button">İHLALİ GEÇ →</button>
-    </div>
-  </div>
-
-  <a class="skip-link" href="#home">İçeriğe atla</a>
+<a class="skip-link" href="#home">İçeriğe atla</a>
 
   <header class="site-header">
     <div class="wrap top">
@@ -76,11 +54,11 @@
       <div>
         <div class="eyebrow eyebrow-pill">
           <span class="eyebrow-dot" aria-hidden="true"></span>
-          FORSAKEN SPAWN · %100 PIBBY MODU
+          Bağımsız yazılım stüdyosu
         </div>
         <h1>
-          <span class="glitch-text" data-text="İyi yazılım.">İyi yazılım.</span><br>
-          <span>Biraz da kaos.</span>
+          <span>İyi yazılım.</span><br>
+          <span>Biraz da karakter.</span>
         </h1>
         <p class="lead">HMZSTUDIOS; masaüstü uygulamaları, dijital araçlar ve yaratıcı içerikler geliştirir. Geri bildirimi dinler, kullanıcı deneyimini her sürümde ileri taşırız.</p>
         <div class="actions">
@@ -91,14 +69,9 @@
       </div>
 
       <div class="hero-art">
-        <img class="spawn-ring-bg" src="assets/forsaken-spawn.svg" alt="" aria-hidden="true">
-        <span class="tag a">SPAWN: AKTİF</span>
+        <span class="tag a">Bağımsız üretim</span>
         <img class="hero-logo" src="assets/hmzstudios-logo.webp" alt="HMZSTUDIOS" width="800" height="447">
-        <span class="tag b">PİBBY // v∞</span>
-        <div class="corruption-meter">
-          <span>CORRUPTION_LVL</span>
-          <strong>100% // GERİ DÖNÜŞ YOK</strong>
-        </div>
+        <span class="tag b">Kullanıcı odaklı</span>
       </div>
     </section>
 
@@ -106,8 +79,8 @@
       <div class="wrap">
         <div class="section-head">
           <div>
-            <div class="eyebrow">// SON İHLALLER &amp; SÜRÜMLER</div>
-            <h2 class="glitch-text" data-text="Güncel sürümler">Güncel sürümler</h2>
+            <div class="eyebrow">Son gelişmeler</div>
+            <h2>Güncel sürümler</h2>
           </div>
           <p class="intro">En son yayımlanan uygulama güncellemeleri. Tüm değişiklik listeleri ve indirme dosyaları Projeler sayfasında.</p>
         </div>
@@ -115,7 +88,7 @@
           <article class="strip-card">
             <div class="release-top">
               <span class="meta">PyVoyager · Windows x64</span>
-              <span class="release-badge">INFECTED · v0.2.0</span>
+              <span class="release-badge">Kararlı sürüm</span>
             </div>
             <h3>PyVoyager 0.2.0</h3>
             <p>Sekme sabitleme/sıralama, yer imi içe-dışa aktarma ve Cloudflare WARP DNS iyileştirmeleri.</p>
@@ -124,7 +97,7 @@
           <article class="strip-card">
             <div class="release-top">
               <span class="meta">HMZtoHDD · Windows</span>
-              <span class="release-badge">ALPHA BREACH</span>
+              <span class="release-badge">Alpha</span>
             </div>
             <h3>NT 5.0 Build 6485</h3>
             <p>Doğrudan HDD/SSD imaj kurulumu, DISM/SFC onarımı ve ISO temizleme profilleri.</p>
@@ -138,8 +111,8 @@
       <div class="wrap">
         <div class="section-head">
           <div>
-            <div class="eyebrow">// SPAWN NOKTALARI</div>
-            <h2 class="glitch-text" data-text="Öne çıkan projeler">Öne çıkan projeler</h2>
+            <div class="eyebrow">Üzerinde çalıştıklarımız</div>
+            <h2>Öne çıkan projeler</h2>
           </div>
           <p class="intro">Açık kaynaklı masaüstü uygulamaları ve sistem araçları.</p>
         </div>
@@ -170,7 +143,7 @@
           </article>
 
           <article class="card">
-            <img class="card-icon" src="assets/forsaken-spawn.webp" alt="YouTube Kanalları simgesi" width="256" height="256" loading="lazy">
+            <img class="card-icon" src="assets/hmzstudios-logo.webp" alt="HMZSTUDIOS simgesi" width="800" height="447" loading="lazy">
             <span class="meta">Stüdyo &amp; İçerik</span>
             <h3>YouTube Kanalları</h3>
             <p>HMZ2, HMZSTUDIOS ve BFDI hayranlarına adanmış HMZ4 kanallarını keşfet.</p>
@@ -189,7 +162,7 @@
       <div class="wrap">
         <div class="join">
           <div>
-            <div class="eyebrow">// TOPLULUĞA KATIL</div>
+            <div class="eyebrow">Topluluğa katıl</div>
             <h2>Birlikte üretelim.</h2>
             <p>Kod, tasarım, test, dokümantasyon veya içerik alanında katkı vermek isteyen herkese açığız. Merak ve iletişim yeterli.</p>
           </div>
@@ -201,7 +174,7 @@
 
   <footer class="wrap footer">
     <div class="foot">
-      <span>© 2026 HMZSTUDIOS · Forsaken Spawn × Pibby Edition</span>
+      <span>© 2026 HMZSTUDIOS Edition</span>
       <div class="footlinks">
         <a href="projects.html#releases">Sürüm notları</a>
         <a href="about.html#channels">Kanallar</a>
