@@ -1,17 +1,43 @@
 (() => {
-  const intro = document.getElementById('studio-intro');
-  if (intro && typeof intro.showModal === 'function') {
-    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-    const key = 'hmz-studio-intro-seen';
-    let seen = false;
-    try { seen = sessionStorage.getItem(key) === '1'; } catch (error) {}
-    if (!seen && !reducedMotion.matches) {
-      intro.showModal();
-      try { sessionStorage.setItem(key, '1'); } catch (error) {}
-      const timer = window.setTimeout(() => intro.close(), 5000);
-      intro.querySelector('.intro-skip').addEventListener('click', () => intro.close());
-      intro.addEventListener('close', () => window.clearTimeout(timer), { once: true });
+  if (typeof HTMLDialogElement !== 'undefined' &&
+      typeof HTMLDialogElement.prototype.showModal === 'function' &&
+      !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const intro = document.createElement('dialog');
+    intro.className = 'studio-intro';
+    intro.setAttribute('aria-labelledby', 'intro-title');
+    intro.innerHTML = `
+      <div class="intro-scene" aria-hidden="true">
+        <div class="intro-beam"></div>
+        <div class="intro-orbit orbit-outer"></div>
+        <div class="intro-orbit orbit-inner"></div>
+        <div class="intro-stars"></div>
+      </div>
+      <div class="intro-content">
+        <div class="intro-emblem">
+          <img class="intro-spawn" src="assets/forsaken-spawn.webp" alt="" width="96" height="96">
+        </div>
+        <p class="intro-kicker">Bağımsız yazılım stüdyosu</p>
+        <h2 id="intro-title">HMZSTUDIOS</h2>
+        <p class="intro-caption">Hoş geldiniz.</p>
+        <div class="intro-progress" aria-hidden="true"><span></span></div>
+        <button class="intro-skip" type="button">Açılışı geç →</button>
+      </div>`;
+    const stars = intro.querySelector('.intro-stars');
+    for (let i = 0; i < 24; i++) {
+      const star = document.createElement('i');
+      star.style.setProperty('--x', `${(i * 37 + 11) % 100}%`);
+      star.style.setProperty('--y', `${(i * 53 + 7) % 100}%`);
+      star.style.setProperty('--delay', `${(i % 6) * 0.22}s`);
+      stars.appendChild(star);
     }
+    document.body.appendChild(intro);
+    intro.showModal();
+    const timer = window.setTimeout(() => intro.close(), 6000);
+    intro.querySelector('.intro-skip').addEventListener('click', () => intro.close());
+    intro.addEventListener('close', () => {
+      window.clearTimeout(timer);
+      intro.remove();
+    }, { once: true });
   }
 
   // 1. Mobile Nav & Active Link
