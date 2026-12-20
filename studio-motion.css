@@ -47,3 +47,42 @@
 @media (prefers-reduced-motion: reduce) {
   .hero-art .spawn-orbit { animation: none; }
 }
+.hero-art .character-scene {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.character-scene::before {
+  content: "";
+  position: absolute;
+  inset: 12% 0;
+  background: radial-gradient(ellipse at 12% 50%, #aa36d84d, transparent 35%),
+    radial-gradient(ellipse at 88% 50%, #b84a794d, transparent 35%);
+  animation: sceneLight 6s ease-in-out infinite alternate;
+}
+.character-scene .character {
+  position: absolute;
+  top: 50%;
+  height: 62%;
+  width: 25%;
+  object-fit: contain;
+  transform: translateY(-50%);
+  animation: characterFloat 5s ease-in-out infinite;
+}
+.character-scene .azure { left: 1%; filter: drop-shadow(0 0 12px #ad48db80); }
+.character-scene .revenger { right: 1%; filter: drop-shadow(0 0 12px #a34b9480); animation-delay: -2.5s; }
+@keyframes characterFloat {
+  0%, 100% { transform: translateY(-50%) rotate(-1deg); }
+  50% { transform: translateY(-54%) rotate(1deg); }
+}
+@keyframes sceneLight {
+  from { opacity: .55; }
+  to { opacity: 1; }
+}
+@media (max-width: 600px) {
+  .character-scene .character { height: 48%; width: 22%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .character-scene .character, .character-scene::before { animation: none; }
+}
