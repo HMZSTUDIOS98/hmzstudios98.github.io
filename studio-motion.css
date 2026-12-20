@@ -63,3 +63,40 @@
   .character-stage * { animation: none !important; transition: none !important; }
   .scene-toggle { display: none; }
 }
+.stage-studio-logo { width: 76px; height: 38px; object-fit: contain; }
+.stage-image img { transform-origin: 50% 72%; }
+.character-stage[data-scene="tease"] .revenger-panel .stage-image img {
+  animation: playfulTilt 1.8s ease-in-out infinite;
+}
+.character-stage[data-scene="warning"] .azure-panel .stage-image img {
+  animation: measuredTilt 2.6s ease-in-out infinite;
+}
+.character-stage[data-scene="flare"] .stage-image img {
+  animation: startledTilt .85s ease-in-out infinite;
+}
+.character-stage[data-scene="calm"] .azure-panel .stage-image img {
+  animation: gentleSway 4.5s ease-in-out infinite;
+}
+.scene-line { transition: opacity .25s ease; }
+@keyframes gentleSway {
+  0%,100% { transform: translateY(0) rotate(0); }
+  50% { transform: translateY(-2px) rotate(-.5deg); }
+}
+@keyframes playfulTilt {
+  0%,100% { transform: rotate(0); }
+  25% { transform: rotate(2deg); }
+  55% { transform: rotate(-2deg); }
+  75% { transform: rotate(1deg); }
+}
+@keyframes measuredTilt {
+  0%,100% { transform: rotate(0); }
+  45%,65% { transform: rotate(-1.8deg) scale(1.015); }
+}
+@keyframes startledTilt {
+  0%,100% { transform: rotate(0); }
+  30% { transform: rotate(-1.5deg) scale(1.02); }
+  65% { transform: rotate(1.5deg) scale(1.02); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .character-stage .stage-image img { animation: none !important; }
+}
