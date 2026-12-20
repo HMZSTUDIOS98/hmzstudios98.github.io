@@ -1,136 +1,103 @@
+.hero-art { isolation: isolate; }
+.hero-art::before, .hero-art::after { pointer-events: none; }
+.hero-art .hero-logo { width: min(40%, 200px); z-index: 2; }
+.hero-art .spawn-orbit {
+  position: absolute; width: min(55%, 260px); opacity: .23;
+  animation: spawnRotate 32s linear infinite; pointer-events: none;
+}
+.hero-art .character-scene { position: absolute; inset: 0; pointer-events: none; }
+.character-scene::before {
+  content: ""; position: absolute; inset: 12% 0;
+  background: radial-gradient(ellipse at 12% 53%, #aa36d85c, transparent 36%),
+    radial-gradient(ellipse at 88% 53%, #d64e794d, transparent 36%);
+  animation: sceneLight 6s ease-in-out infinite alternate;
+}
+.character-scene .character {
+  position: absolute; top: 51%; height: 63%; width: 25%;
+  object-fit: contain; transform-origin: 50% 85%; will-change: transform;
+}
+.character-scene .azure {
+  left: 1%; filter: drop-shadow(0 0 12px #ad48db80);
+  animation: azureScene 12s ease-in-out infinite;
+}
+.character-scene .revenger {
+  right: 1%; filter: drop-shadow(0 0 12px #a34b9480);
+  animation: revengerScene 12s ease-in-out infinite;
+}
+@keyframes azureScene {
+  0%, 100% { transform: translateY(-50%) rotate(-2deg); }
+  15% { transform: translateY(-53%) rotate(1deg); }
+  30% { transform: translate(12%, -54%) rotate(5deg); }
+  42% { transform: translate(8%, -51%) rotate(1deg); }
+  57% { transform: translate(-5%, -55%) rotate(-5deg); }
+  72% { transform: translateY(-52%) rotate(-1deg); }
+  88% { transform: translateY(-51%) rotate(-3deg); }
+}
+@keyframes revengerScene {
+  0%, 100% { transform: translateY(-50%) rotate(2deg); }
+  18% { transform: translateY(-53%) rotate(-1deg); }
+  36% { transform: translate(-8%, -52%) rotate(-4deg); }
+  52% { transform: translate(-13%, -55%) rotate(-6deg); }
+  65% { transform: translate(-4%, -54%) rotate(3deg); }
+  82% { transform: translateY(-52%) rotate(1deg); }
+}
+.character-dialogue {
+  position: absolute; top: 16%; z-index: 3; padding: 5px 9px;
+  border: 1px solid #c9a7ec80; border-radius: 10px; background: #21162e;
+  color: #f5eaff; font-size: clamp(9px, 1vw, 12px); opacity: 0;
+}
+.azure-line { left: 4%; animation: azureLine 12s infinite; }
+.revenger-line { right: 4%; animation: revengerLine 12s infinite; }
+@keyframes azureLine {
+  0%, 12%, 38%, 100% { opacity: 0; transform: translateY(4px); }
+  18%, 32% { opacity: 1; transform: translateY(0); }
+}
+@keyframes revengerLine {
+  0%, 42%, 72%, 100% { opacity: 0; transform: translateY(4px); }
+  48%, 66% { opacity: 1; transform: translateY(0); }
+}
 .hero-art .tag {
-  background: #241b35;
-  border: 1px solid #b99ada70;
-  color: #f3e8ff;
-  box-shadow: 0 5px 20px #0c071a80;
-  animation: tagFloat 4s ease-in-out infinite;
+  background: #241b35; border: 1px solid #b99ada70; color: #f3e8ff;
+  box-shadow: 0 5px 20px #0c071a80; animation: tagFloat 4s ease-in-out infinite;
 }
 .hero-art .tag.b { animation-delay: -2s; }
 .hero-art .tag.c { right: 7%; top: 13%; animation-delay: -1s; }
 .hero-art .tag.d { left: 7%; bottom: 13%; animation-delay: -3s; }
-.hero-art .tag::before {
-  box-shadow: 0 0 9px currentColor;
-  animation: tagPulse 2s ease-in-out infinite;
-}
-.hero-art .tag.a::before { color: #bba1ff; background: currentColor; }
-.hero-art .tag.b::before { color: #e7b5cf; background: currentColor; }
 .hero-art .hero-logo { animation: logoGlow 5s ease-in-out infinite; }
-@keyframes tagFloat {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-6px); }
+.scene-toggle {
+  position: absolute; bottom: 7px; right: 9px; z-index: 5;
+  border: 1px solid #b99ada70; border-radius: 20px; background: #21162e;
+  color: #f3e8ff; padding: 4px 9px; font: inherit; font-size: 11px; cursor: pointer;
 }
-@keyframes tagPulse {
-  50% { opacity: .55; }
-}
+@keyframes spawnRotate { to { transform: rotate(360deg); } }
+@keyframes sceneLight { from { opacity: .55; } to { opacity: 1; } }
+@keyframes tagFloat { 50% { transform: translateY(-4px); } }
 @keyframes logoGlow {
   0%, 100% { filter: drop-shadow(0 0 12px #a981d955); }
-  50% { filter: drop-shadow(0 0 24px #c09af5aa); }
+  50% { filter: drop-shadow(0 0 20px #c09af588); }
 }
-@media (prefers-reduced-motion: reduce) {
-  .hero-art .tag, .hero-art .tag::before, .hero-art .hero-logo { animation: none; }
-}
-@media (max-width: 600px) {
-  .hero-art .tag { font-size: .65rem; padding: 5px 8px; }
-}
-.hero-art .spawn-orbit {
-  position: absolute;
-  width: min(68%, 275px);
-  height: auto;
-  opacity: .24;
-  pointer-events: none;
-  animation: spawnRotate 24s linear infinite;
-  filter: drop-shadow(0 0 14px #bd9bf2);
-}
-@keyframes spawnRotate {
-  to { transform: rotate(360deg); }
-}
-@media (prefers-reduced-motion: reduce) {
-  .hero-art .spawn-orbit { animation: none; }
-}
-.hero-art .character-scene {
-  position: absolute;
-  inset: 0;
-  overflow: hidden;
-  pointer-events: none;
-}
-.character-scene::before {
-  content: "";
-  position: absolute;
-  inset: 12% 0;
-  background: radial-gradient(ellipse at 12% 50%, #aa36d84d, transparent 35%),
-    radial-gradient(ellipse at 88% 50%, #b84a794d, transparent 35%);
-  animation: sceneLight 6s ease-in-out infinite alternate;
-}
-.character-scene .character {
-  position: absolute;
-  top: 50%;
-  height: 62%;
-  width: 25%;
-  object-fit: contain;
-  transform: translateY(-50%);
-  animation: characterFloat 5s ease-in-out infinite;
-}
-.character-scene .azure { left: 1%; filter: drop-shadow(0 0 12px #ad48db80); }
-.character-scene .revenger { right: 1%; filter: drop-shadow(0 0 12px #a34b9480); animation-delay: -2.5s; }
-@keyframes characterFloat {
-  0%, 100% { transform: translateY(-50%) rotate(-1deg); }
-  50% { transform: translateY(-54%) rotate(1deg); }
-}
-@keyframes sceneLight {
-  from { opacity: .55; }
-  to { opacity: 1; }
+.hero-art.is-paused *, .hero-art.is-paused *::before, .hero-art.is-paused *::after {
+  animation-play-state: paused !important;
 }
 @media (max-width: 600px) {
-  .character-scene .character { height: 48%; width: 22%; }
+  .hero-art { height: 355px; align-items: start; }
+  .hero-art .hero-logo { margin-top: 16px; width: 32%; }
+  .hero-art .spawn-orbit { top: 8px; width: 100px; left: calc(50% - 50px); }
+  .character-scene .character { top: 58%; height: 49%; width: 37%; }
+  .character-scene .azure { left: 7%; }
+  .character-scene .revenger { right: 7%; }
+  .character-dialogue { top: 34%; font-size: 10px; }
+  .azure-line { left: 9%; }
+  .revenger-line { right: 9%; }
+  .hero-art .tag { font-size: .65rem; padding: 4px 7px; }
+  .hero-art .tag.a { top: auto; bottom: 18%; left: 3%; }
+  .hero-art .tag.b { bottom: 18%; right: 3%; }
+  .hero-art .tag.c { top: 5%; right: 3%; }
+  .hero-art .tag.d { top: 5%; left: 3%; bottom: auto; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .character-scene .character, .character-scene::before { animation: none; }
-}
-.character-scene .azure { animation: azureScene 12s ease-in-out infinite; }
-.character-scene .revenger { animation: revengerScene 12s ease-in-out infinite; }
-.character-dialogue {
-  position: absolute;
-  top: 19%;
-  z-index: 2;
-  padding: 5px 9px;
-  border: 1px solid #c9a7ec80;
-  border-radius: 10px;
-  background: #21162e;
-  color: #f5eaff;
-  font-size: clamp(9px, 1vw, 12px);
-  opacity: 0;
-}
-.azure-line { left: 5%; animation: azureLine 12s infinite; }
-.revenger-line { right: 5%; animation: revengerLine 12s infinite; }
-@keyframes azureScene {
-  0%, 100% { transform: translateY(-50%) rotate(-1deg); }
-  25% { transform: translate(8%, -54%) rotate(3deg); }
-  45% { transform: translate(12%, -51%) rotate(1deg); }
-  65% { transform: translate(-3%, -55%) rotate(-4deg); }
-  80% { transform: translateY(-52%) rotate(-2deg); }
-}
-@keyframes revengerScene {
-  0%, 100% { transform: translateY(-50%) rotate(1deg); }
-  25% { transform: translateY(-53%) rotate(-1deg); }
-  45% { transform: translate(-10%, -52%) rotate(-4deg); }
-  65% { transform: translate(-6%, -55%) rotate(3deg); }
-  80% { transform: translateY(-52%) rotate(2deg); }
-}
-@keyframes azureLine {
-  0%, 12%, 38%, 100% { opacity: 0; }
-  18%, 32% { opacity: 1; }
-}
-@keyframes revengerLine {
-  0%, 42%, 72%, 100% { opacity: 0; }
-  48%, 66% { opacity: 1; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .character-scene .azure, .character-scene .revenger, .character-dialogue { animation: none; }
-}
-
-.hero-art .character-scene .azure { animation: azureScene 12s ease-in-out infinite; }
-.hero-art .character-scene .revenger { animation: revengerScene 12s ease-in-out infinite; }
-@media (prefers-reduced-motion: reduce) {
-  .hero-art .character-scene .azure, .hero-art .character-scene .revenger,
-  .character-dialogue { animation: none; }
+  .hero-art *, .hero-art *::before, .hero-art *::after {
+    animation: none !important; will-change: auto !important;
+  }
+  .scene-toggle, .character-dialogue { display: none; }
 }
