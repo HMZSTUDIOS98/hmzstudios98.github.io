@@ -8,15 +8,24 @@
     const close = () => {
       nav.classList.remove('open');
       btn.setAttribute('aria-expanded', 'false');
+      btn.setAttribute('aria-label', 'Menüyü aç');
     };
     btn.addEventListener('click', () => {
       const open = nav.classList.toggle('open');
       btn.setAttribute('aria-expanded', String(open));
+      btn.setAttribute('aria-label', open ? 'Menüyü kapat' : 'Menüyü aç');
     });
     nav.querySelectorAll('a').forEach((a) => a.addEventListener('click', close));
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') close();
+      if (e.key === 'Escape' && nav.classList.contains('open')) {
+        close();
+        btn.focus();
+      }
     });
+    document.addEventListener('pointerdown', (e) => {
+      if (!nav.contains(e.target) && !btn.contains(e.target)) close();
+    });
+    matchMedia('(max-width: 840px)').addEventListener('change', close);
 
     const current = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
     nav.querySelectorAll('a[data-page]').forEach((a) => {

@@ -1,0 +1,64 @@
+/* Layout for phones and tablets */
+@media (max-width: 840px) {
+  :root { --mobile-gutter: max(18px, env(safe-area-inset-left), env(safe-area-inset-right)); }
+  html { scroll-padding-top: 76px; }
+  .wrap { width: calc(100% - 2 * var(--mobile-gutter)); }
+  .site-header { padding-top: env(safe-area-inset-top); backdrop-filter: none; -webkit-backdrop-filter: none; background: #15111d; }
+  .top { height: 60px; gap: 12px; }
+  .brand-wrap { min-width: 0; gap: 7px; }
+  .brand-logo { width: 104px; height: 48px; }
+  .brand-spawn { width: 25px; height: 25px; }
+  .nav-toggle { width: 44px; height: 44px; flex: none; border-radius: 12px; }
+  .nav { top: calc(100% + 5px); padding: 8px; gap: 3px; background: #211a2b; backdrop-filter: none; max-height: calc(100dvh - 80px); overflow-y: auto; }
+  .nav a { display: flex; align-items: center; min-height: 46px; padding: 10px 14px; font-size: 15px; }
+  .nav a.active { background: #c6a4ed18; }
+  .nav .join-link { justify-content: center; border-radius: 10px; }
+  .hero { min-height: 0; grid-template-columns: minmax(0, 1fr); gap: 24px; padding: 30px 0 36px; }
+  .hero h1 { font-size: clamp(2.35rem, 8.5vw, 4rem); line-height: 1.04; margin: 15px 0; }
+  .lead { font-size: 1rem; line-height: 1.6; margin: 0; }
+  .actions { margin-top: 20px; gap: 8px; }
+  .btn { min-height: 44px; justify-content: center; padding: 10px 14px; font-size: .875rem; }
+  .hero-art { height: auto; min-height: 245px; padding: 20px 12px; border-radius: 20px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; align-content: center; }
+  .hero-art::before, .hero-art::after { width: 190px; height: 190px; left: 50%; top: 50%; translate: -50% -50%; pointer-events: none; }
+  .hero-art::after { width: 145px; height: 145px; }
+  .hero-art .hero-logo { grid-column: 1 / -1; grid-row: 1; width: min(65%, 240px); height: 112px; object-fit: contain; justify-self: center; }
+  .hero-art .spawn-orbit { width: 145px; left: 50%; top: 16px; margin-left: -72px; }
+  .hero-art .tag, .hero-art .tag.a, .hero-art .tag.b, .hero-art .tag.c, .hero-art .tag.d { position: relative; inset: auto; justify-self: center; padding: 5px 8px; font-size: .68rem; gap: 5px; backdrop-filter: none; text-align: center; min-width: 0; }
+  .hero-art .tag::before { flex: none; }
+  .section { padding: 34px 0; }
+  .section-head { display: block; margin-bottom: 18px; }
+  .section h2 { font-size: clamp(1.65rem, 6vw, 2.3rem); }
+  .intro { font-size: .9375rem; line-height: 1.55; margin: 8px 0 0; }
+  .page-hero { padding: 30px 0 25px; }
+  .page-hero h1 { font-size: clamp(2rem, 7.5vw, 3rem); margin: 12px 0; }
+  .strip-grid, .release-list, .cards, .channels, .values, .jokes, .quips, .about-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .strip-card, .card, .release, .channel, .joke, .quip, .privacy-box { min-width: 0; padding: 17px; border-radius: 15px; }
+  .card { min-height: 0; }
+  .card p, .strip-card p, .release-summary, .release li, .privacy-box p, .quip { font-size: .9375rem; }
+  .release-top, .release-actions { flex-wrap: wrap; }
+  .release-actions { gap: 8px 14px; }
+  .release-actions .btn { width: 100%; }
+  .card .link, .strip-card .link, .release .link, .footlinks a { display: inline-flex; align-items: center; min-height: 42px; font-size: .875rem; }
+  .channel-media { height: 110px; }
+  .channel small { min-height: 0; }
+  .join { grid-template-columns: minmax(0, 1fr); padding: 18px; gap: 14px; }
+  .join .btn { white-space: normal; }
+  .foot { gap: 8px; flex-direction: column; }
+  .footlinks { gap: 0 14px; }
+  .footer { padding-bottom: calc(24px + env(safe-area-inset-bottom)); }
+  .to-top { right: max(12px, env(safe-area-inset-right)); bottom: max(12px, env(safe-area-inset-bottom)); width: 44px; height: 44px; backdrop-filter: none; }
+  .veil-intro { padding: 16px; }
+  .veil-wing { width: 40vw; }
+  .veil-skip { min-height: 44px; }
+  .anniversary-inner { flex-wrap: wrap; gap: 12px; padding: 16px; }
+  .anniversary-art { max-width: 100%; }
+}
+
+@media (max-width: 540px) {
+  .actions { display: grid; grid-template-columns: minmax(0, 1fr); }
+  .hero-art .tag { font-size: .65rem; }
+}
+
+@media (min-width: 600px) and (max-width: 840px) {
+  .strip-grid, .release-list, .cards, .channels, .values, .jokes, .quips { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
