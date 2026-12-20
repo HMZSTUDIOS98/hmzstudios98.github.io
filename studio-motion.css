@@ -32,3 +32,18 @@
 @media (max-width: 600px) {
   .hero-art .tag { font-size: .65rem; padding: 5px 8px; }
 }
+.hero-art .spawn-orbit {
+  position: absolute;
+  width: min(68%, 275px);
+  height: auto;
+  opacity: .24;
+  pointer-events: none;
+  animation: spawnRotate 24s linear infinite;
+  filter: drop-shadow(0 0 14px #bd9bf2);
+}
+@keyframes spawnRotate {
+  to { transform: rotate(360deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-art .spawn-orbit { animation: none; }
+}
