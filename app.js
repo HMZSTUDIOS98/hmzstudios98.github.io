@@ -39,15 +39,4 @@
     syncTop();
   }
 
-  document.querySelectorAll('.voyager-demo').forEach((demo) => {
-    const toggle = demo.querySelector('.voyager-pause');
-    if (!toggle) return;
-    toggle.hidden = false;
-    toggle.addEventListener('click', () => {
-      const paused = demo.classList.toggle('is-paused');
-      toggle.setAttribute('aria-pressed', String(paused));
-      toggle.textContent = paused ? 'Oynat' : 'Durdur';
-    });
-  });
-
 })();
