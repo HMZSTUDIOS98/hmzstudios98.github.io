@@ -5,10 +5,12 @@
   const label = stage.querySelector('.scene-label');
   const line = stage.querySelector('.scene-line');
   const scenes = [
-    ['calm', 'HMZAZURE', 'Sakin olalım. Seni dinliyorum.', 5000],
-    ['tease', 'REVENGER', 'Sabır testi başladı, dostum!', 4000],
-    ['warning', 'HMZAZURE', 'Bu şakayı daha önce konuşmuştuk.', 4000],
-    ['flare', 'REVENGER', 'Peki, şimdi ortalık karışacak!', 3000]
+    ['calm', 'HMZAZURE', 'Buyur, önce sen konuş. Dinliyorum.', 4500],
+    ['tease', 'REVENGER', 'Güzel. Önce intikam listemin başlığını okuyayım.', 4500],
+    ['tease', 'REVENGER', 'Birinci madde… seni yine gülümsetemedim!', 4000],
+    ['warning', 'HMZAZURE', 'Bir şaka daha yapmadan önce iyi düşün.', 4000],
+    ['flare', 'REVENGER', 'Peki. Listeyi alfabetik sıraya koydum!', 3500],
+    ['settle', 'HMZAZURE', 'Derin bir nefes. Baştan başlayalım.', 4000]
   ];
   let index = 0, timer, paused = false;
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
@@ -30,6 +32,13 @@
     paused = !paused;
     button.setAttribute('aria-pressed', String(paused));
     button.textContent = paused ? 'Hareketi başlat' : 'Hareketi durdur';
+    sync();
+  });
+  stage.querySelector('.scene-replay').addEventListener('click', () => {
+    index = 0;
+    paused = false;
+    button.setAttribute('aria-pressed', 'false');
+    button.textContent = 'Hareketi durdur';
     sync();
   });
   document.addEventListener('visibilitychange', sync);
