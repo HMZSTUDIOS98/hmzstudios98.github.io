@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="tr" data-studio="HMZSTUDIOS">
+<html lang="tr" data-studio="HMZSTUDIOS" data-studio-intro>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -32,6 +32,8 @@
   <link rel="stylesheet" href="lobby.css">
   <link rel="stylesheet" href="studio-motion.css">
   <link rel="stylesheet" href="mobile.css">
+  <link rel="stylesheet" href="github-releases.css">
+  <link rel="stylesheet" href="studio-intro.css">
 </head>
 <body>
 
@@ -92,26 +94,7 @@
           </div>
           <p class="intro">En son yayımlanan uygulama güncellemeleri. Tüm değişiklik listeleri ve indirme dosyaları Projeler sayfasında.</p>
         </div>
-        <div class="strip-grid">
-          <article class="strip-card">
-            <div class="release-top">
-              <span class="meta">PyVoyager · Windows x64</span>
-              <span class="release-badge">Kararlı sürüm</span>
-            </div>
-            <h3>PyVoyager 0.2.0</h3>
-            <p>Sekme sabitleme/sıralama, yer imi içe-dışa aktarma ve Cloudflare WARP DNS iyileştirmeleri.</p>
-            <a class="link" href="projects.html#releases">Sürüm notları ve indirme →</a>
-          </article>
-          <article class="strip-card">
-            <div class="release-top">
-              <span class="meta">HMZtoHDD · Windows</span>
-              <span class="release-badge">Alpha</span>
-            </div>
-            <h3>NT 5.0 Build 6485</h3>
-            <p>Doğrudan HDD/SSD imaj kurulumu, DISM/SFC onarımı ve ISO temizleme profilleri.</p>
-            <a class="link" href="projects.html#releases">Sürüm notları ve indirme →</a>
-          </article>
-        </div>
+        <div class="strip-grid"><div data-release-feed="PyVoyager" data-limit="1" data-compact="true"><p>GitHub sürümleri yükleniyor…</p><a href="https://github.com/HMZSTUDIOS98/PyVoyager/releases">GitHub Releases ↗</a></div><div data-release-feed="HMZtoHDD" data-limit="1" data-compact="true"><p>GitHub sürümleri yükleniyor…</p><a href="https://github.com/HMZSTUDIOS98/HMZtoHDD/releases">GitHub Releases ↗</a></div></div>
       </div>
     </section>
 
@@ -196,5 +179,7 @@
   <script src="app.js"></script>
   <script src="anniversary.js"></script>
   <script src="nocturne.js"></script>
+  <script src="github-releases.js"></script>
+  <script src="studio-intro.js"></script>
 </body>
 </html>

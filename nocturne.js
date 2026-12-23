@@ -31,6 +31,7 @@
       brand.prepend(mark);
     }
   });
+  if (name === 'HMZSTUDIOS' && document.documentElement.hasAttribute('data-studio-intro')) return;
   if (typeof HTMLDialogElement === 'undefined' ||
       typeof HTMLDialogElement.prototype.showModal !== 'function' ||
       window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;

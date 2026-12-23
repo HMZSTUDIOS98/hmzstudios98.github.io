@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="tr" data-studio="HMZSTUDIOS">
+<html lang="tr" data-studio="HMZSTUDIOS" data-studio-intro>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -17,6 +17,8 @@
   <link rel="stylesheet" href="anniversary.css">
   <link rel="stylesheet" href="lobby.css">
   <link rel="stylesheet" href="mobile.css">
+  <link rel="stylesheet" href="github-releases.css">
+  <link rel="stylesheet" href="studio-intro.css">
 </head>
 <body>
 
@@ -59,50 +61,7 @@
           <p class="intro">Uygulamalarımızın en son sürümleri, öne çıkan değişiklikler ve indirme bağlantıları. Ayrıntılı notlar GitHub Releases sayfasında.</p>
         </div>
 
-        <div class="release-list">
-          <article class="release">
-            <div class="release-top">
-              <span class="meta">PyVoyager · Windows x64</span>
-              <span class="release-badge">Kararlı sürüm</span>
-            </div>
-            <h3>PyVoyager 0.2.0</h3>
-            <time class="release-date" datetime="2026-12-14">14 Aralık 2026</time>
-            <p class="release-summary">Sekmeler ve yer imleri yenilendi; ağ ve kararlılık iyileştirmeleri geldi.</p>
-            <ul>
-              <li>Sekmeleri sabitleme, sürükleyerek sıralama ve yeni sekme düğmesi eklendi.</li>
-              <li>Yer imleri içe/dışa aktarılabiliyor; ayarlar ve indirme panelleri güncellendi.</li>
-              <li>Cloudflare WARP kısayolu eklendi; DNS artık Windows ve kurulu VPN/DNS uygulamalarını kullanıyor.</li>
-              <li>WebEngine kapanış sırası düzeltildi.</li>
-            </ul>
-            <div class="release-actions">
-              <a class="btn primary" href="https://github.com/HMZSTUDIOS98/PyVoyager/releases/download/v0.2.0/PyVoyager-Setup-0.2.0.exe">Windows için indir ↗</a>
-              <a class="link" href="https://hmzstudios98.github.io/PyVoyager/" target="_blank" rel="noopener noreferrer">Proje web sitesi ↗</a>
-              <a class="link" href="https://github.com/HMZSTUDIOS98/PyVoyager/releases/tag/v0.2.0" target="_blank" rel="noopener noreferrer">Tam sürüm notları ↗</a>
-            </div>
-          </article>
-
-          <article class="release">
-            <div class="release-top">
-              <span class="meta">HMZtoHDD · Windows</span>
-              <span class="release-badge">Alpha</span>
-            </div>
-            <h3>NT 5.0 Build 6485</h3>
-            <time class="release-date" datetime="2026-12-04">4 Aralık 2026</time>
-            <p class="release-summary">Disk kurulumu, Windows bakımı ve ISO düzenleme araçları genişletildi.</p>
-            <ul>
-              <li>Windows imajını doğrudan HDD/SSD’ye uygulama ve isteğe bağlı katılımsız ilk kurulum.</li>
-              <li>Çalışan ve çevrimdışı Windows için güncelleme akışları, DISM ve SFC onarımı.</li>
-              <li>ISO temizleme profilleri, değişiklik önizlemesi ve yeni ISO üretimi.</li>
-              <li>İsteğe bağlı Windows 11 optimizasyonu; OEM sürücülerini kullanıcı seçer.</li>
-            </ul>
-            <div class="release-actions">
-              <a class="btn primary" href="https://github.com/HMZSTUDIOS98/HMZtoHDD/releases/download/v5.0.6485-alpha/HMZtoHDD-v5.0.6485-alpha-Setup.exe">Alpha sürümünü indir ↗</a>
-              <a class="link" href="https://hmzstudios98.github.io/HMZtoHDD/" target="_blank" rel="noopener noreferrer">Proje web sitesi ↗</a>
-              <a class="link" href="https://github.com/HMZSTUDIOS98/HMZtoHDD/releases/tag/v5.0.6485-alpha" target="_blank" rel="noopener noreferrer">Tam sürüm notları ↗</a>
-            </div>
-            <p class="release-summary release-note">Not: USB’den başlatılan klasik Windows Setup akışı bu sürümde yok. Uygulama içi güncellemenin uçtan uca doğrulaması henüz tamamlanmadı.</p>
-          </article>
-        </div>
+        <div class="release-list"><div data-release-feed="PyVoyager"><p>GitHub sürümleri yükleniyor…</p><a href="https://github.com/HMZSTUDIOS98/PyVoyager/releases">GitHub Releases ↗</a></div><div data-release-feed="HMZtoHDD"><p>GitHub sürümleri yükleniyor…</p><a href="https://github.com/HMZSTUDIOS98/HMZtoHDD/releases">GitHub Releases ↗</a></div></div>
       </div>
     </section>
 
@@ -178,5 +137,7 @@
   <script src="app.js"></script>
   <script src="anniversary.js"></script>
   <script src="nocturne.js"></script>
+  <script src="github-releases.js"></script>
+  <script src="studio-intro.js"></script>
 </body>
 </html>
