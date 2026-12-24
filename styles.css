@@ -689,6 +689,15 @@ a {
   border: 1px solid var(--line);
 }
 
+.card-icon-youtube {
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  object-fit: contain;
+  padding: 5px;
+  background: #271b37;
+  border-color: #795a9a;
+}
+
 .card .card-icon + .meta {
   margin-top: 16px;
 }
