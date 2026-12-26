@@ -2,7 +2,7 @@
 [data-release-feed] .release-box { margin: 1rem 0; }
 [data-release-feed] .strip-card { height: 100%; }
 .release-row { display: flex; flex-wrap: wrap; align-items: flex-start; gap: .65rem; }
-.release-row .release-details { flex: 1 1 220px; min-width: 0; }
+.release-row .release-details { flex: 1 1 180px; min-width: 0; }
 .release-quick-download {
   display: inline-flex;
   align-items: center;
@@ -47,6 +47,10 @@
 }
 [data-project="HMZtoHDD"] .release-summary-toggle {
   background-image: linear-gradient(110deg, #271b37f2, #46304edc), url("assets/lobby/lobby-background.png");
+}
+[data-project="HMZLauncher"] .release-summary-toggle {
+  background-image: linear-gradient(110deg, #28143df2, #4b236adc), url("assets/lobby/lobby-background.png");
+  border-color: #c084fc7a;
 }
 .release-summary-toggle:hover { border-color: #d3aaff; box-shadow: 0 0 14px #a96df43b; }
 .release-project-logo {
