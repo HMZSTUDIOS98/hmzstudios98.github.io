@@ -1,7 +1,12 @@
 (() => {
   'use strict';
   const owner = 'HMZSTUDIOS98';
-  const projects = ['PyVoyager', 'HMZtoHDD'];
+  const projects = ['PyVoyager', 'HMZtoHDD', 'HMZLauncher'];
+  const projectLogos = {
+    PyVoyager: 'assets/pyvoyager-logo.webp',
+    HMZtoHDD: 'assets/hmztohdd-logo.webp',
+    HMZLauncher: 'assets/hmzlauncher-logo.png'
+  };
   const el = (tag, cls, text) => {
     const node = document.createElement(tag);
     if (cls) node.className = cls;
@@ -60,7 +65,7 @@
       const row = el('div', 'release-row');
       const summary = el('summary', 'release-summary-toggle');
       const logo = el('img', 'release-project-logo');
-      logo.src = 'assets/' + (project === 'PyVoyager' ? 'pyvoyager-logo.webp' : 'hmztohdd-logo.webp');
+      logo.src = projectLogos[project] || 'assets/hmzlauncher-logo.png';
       logo.alt = '';
       logo.width = 48;
       logo.height = 48;
