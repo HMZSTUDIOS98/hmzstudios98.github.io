@@ -1,4 +1,4 @@
-(() => {
+﻿(() => {
   'use strict';
 
   const root = document.documentElement;
@@ -41,7 +41,7 @@
       <div class="si-halo"></div>
       <div class="si-halo-inner"></div>
       <div class="si-spawn">
-        <img src="${new URL('assets/forsaken-spawn.webp', base)}" alt="">
+        <img src="${new URL('assets/forsaken-spawn.webp?v=hd', base)}" alt="">
       </div>
       <div class="si-products">
         <div class="si-project si-launcher">
