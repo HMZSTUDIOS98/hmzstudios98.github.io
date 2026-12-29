@@ -1,4 +1,4 @@
-.studio-intro {
+﻿.studio-intro {
   position: fixed;
   inset: 0;
   width: 100%;
@@ -79,7 +79,7 @@
   height: auto;
   border-radius: 50%;
   will-change: transform;
-  animation: si-spawn-spin 14s linear infinite;
+  animation: si-spawn-spin 7s linear infinite;
 }
 
 .si-products {
