@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#17131d">
+  <meta name="theme-color" content="#110e18">
   <title>HMZSTUDIOS</title>
   <meta name="description" content="HMZSTUDIOS: bağımsız yazılım projeleri, haberler, YouTube kanalları ve topluluğa katılım.">
   <link rel="canonical" href="https://hmzstudios98.github.io/">
@@ -26,19 +26,29 @@
   <meta name="twitter:description" content="HMZSTUDIOS: bağımsız yazılım projeleri, haberler, YouTube kanalları ve topluluğa katılım.">
   <meta name="twitter:image" content="https://hmzstudios98.github.io/HMZSTUDIOS-logo-transparent.png">
 
-<link rel="stylesheet" href="styles.css?v=2">
-  <link rel="stylesheet" href="nocturne.css">
+  <style>
+    html.intro-pending{background:#08070d;overflow:hidden}
+    html.intro-pending body>*:not(.studio-intro):not(.product-intro){opacity:0!important;visibility:hidden!important;pointer-events:none!important}
+  </style>
+  <script>
+  (function(){
+    var d=document.documentElement;
+    var marker='hmz-studio-intro';
+    var nav=performance.getEntriesByType&&performance.getEntriesByType('navigation')[0];
+    if(!window.HTMLDialogElement||!HTMLDialogElement.prototype.showModal||(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches))return;
+    if(nav&&nav.type==='back_forward')return;
+    if((!nav||nav.type!=='reload')&&window.name===marker)return;
+    d.classList.add('intro-pending');
+    setTimeout(function(){d.classList.remove('intro-pending');},6500);
+  })();
+  </script>
+  <link rel="stylesheet" href="styles.css?v=3">
   <link rel="stylesheet" href="anniversary.css">
   <link rel="stylesheet" href="lobby.css">
-  <link rel="stylesheet" href="studio-motion.css">
-  <link rel="stylesheet" href="mobile.css">
-  <link rel="stylesheet" href="github-releases.css?v=7">
   <link rel="stylesheet" href="studio-intro.css">
-  <link rel="stylesheet" href="button-icons.css?v=1">
 </head>
 <body>
-
-<a class="skip-link" href="#home">İçeriğe atla</a>
+  <a class="skip-link" href="#home">İçeriğe atla</a>
 
   <header class="site-header">
     <div class="wrap top">
@@ -46,7 +56,7 @@
         <img class="brand-spawn" src="assets/forsaken-spawn.webp" alt="" width="30" height="30">
         <img class="brand-logo" src="assets/hmzstudios-logo.webp" alt="HMZSTUDIOS logosu" width="800" height="447">
       </a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Menüyü aç veya kapat">☰</button>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Menüyü aç">☰</button>
       <nav class="nav" id="main-nav" aria-label="Ana gezinme">
         <a href="index.html" data-page="index.html">Ana Sayfa</a>
         <a href="projects.html" data-page="projects.html">Projeler</a>
@@ -62,13 +72,13 @@
       <div>
         <div class="eyebrow eyebrow-pill">
           <span class="eyebrow-dot" aria-hidden="true"></span>
-          Bağımsız yazılım stüdyosu
+          Bağımsız yazılım stüdyosu · Sıfır kurumsal jargon
         </div>
         <h1>
           <span>İyi yazılım.</span><br>
           <span>Biraz da karakter.</span>
         </h1>
-        <p class="lead">HMZSTUDIOS; masaüstü uygulamaları, dijital araçlar ve yaratıcı içerikler geliştirir. Geri bildirimi dinler, kullanıcı deneyimini her sürümde ileri taşırız.</p>
+        <p class="lead">HMZSTUDIOS; masaüstü uygulamaları, dijital araçlar ve yaratıcı içerikler geliştirir. Geri bildirimi dinler, “bende çalışıyordu” demeden her sürümü ileri taşırız.</p>
         <div class="actions">
           <a class="btn primary" href="projects.html#releases">Son sürümleri gör</a>
           <a class="btn" href="projects.html">Projeleri incele</a>
@@ -77,12 +87,17 @@
       </div>
 
       <div class="hero-art">
-        <img class="spawn-orbit" src="assets/forsaken-spawn.webp" alt="" aria-hidden="true">
-        <span class="tag a">Hız odaklı</span>
+        <div class="hero-art-top">
+          <img class="spawn-orbit" src="assets/forsaken-spawn.webp" alt="" width="40" height="40" aria-hidden="true">
+          <span class="hero-badge">Stüdyo vitrini · Açık kaynak</span>
+        </div>
         <img class="hero-logo" src="assets/hmzstudios-logo.webp" alt="HMZSTUDIOS" width="800" height="447">
-        <span class="tag b">Geri bildirimle gelişen</span>
-        <span class="tag c">Düzenli sürümler</span>
-        <span class="tag d">Özgün projeler</span>
+        <div class="hero-tags">
+          <span class="tag a">Hız odaklı</span>
+          <span class="tag b">Geri bildirimle gelişen</span>
+          <span class="tag c">Düzenli sürümler</span>
+          <span class="tag d">Özgün projeler</span>
+        </div>
       </div>
     </section>
 
@@ -95,7 +110,20 @@
           </div>
           <p class="intro">En son yayımlanan uygulama güncellemeleri. Tüm değişiklik listeleri ve indirme dosyaları Projeler sayfasında.</p>
         </div>
-        <div class="strip-grid"><div data-release-feed="HMZLauncher" data-limit="1" data-compact="true"><p>GitHub sürümleri yükleniyor…</p><a href="https://github.com/HMZSTUDIOS98/HMZLauncher/releases">GitHub Releases ↗</a></div><div data-release-feed="PyVoyager" data-limit="1" data-compact="true"><p>GitHub sürümleri yükleniyor…</p><a href="https://github.com/HMZSTUDIOS98/PyVoyager/releases">GitHub Releases ↗</a></div><div data-release-feed="HMZtoHDD" data-limit="1" data-compact="true"><p>GitHub sürümleri yükleniyor…</p><a href="https://github.com/HMZSTUDIOS98/HMZtoHDD/releases">GitHub Releases ↗</a></div></div>
+        <div class="strip-grid">
+          <div data-release-feed="HMZLauncher" data-limit="1" data-compact="true">
+            <p>GitHub API’den son sürümler getiriliyor (kahve demlenirken biter)…</p>
+            <a href="https://github.com/HMZSTUDIOS98/HMZLauncher/releases">GitHub Releases ↗</a>
+          </div>
+          <div data-release-feed="PyVoyager" data-limit="1" data-compact="true">
+            <p>GitHub API’den son sürümler getiriliyor (kahve demlenirken biter)…</p>
+            <a href="https://github.com/HMZSTUDIOS98/PyVoyager/releases">GitHub Releases ↗</a>
+          </div>
+          <div data-release-feed="HMZtoHDD" data-limit="1" data-compact="true">
+            <p>GitHub API’den son sürümler getiriliyor (kahve demlenirken biter)…</p>
+            <a href="https://github.com/HMZSTUDIOS98/HMZtoHDD/releases">GitHub Releases ↗</a>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -179,7 +207,10 @@
 
   <footer class="wrap footer">
     <div class="foot">
-      <span>© 2026 HMZSTUDIOS Edition</span>
+      <div class="foot-copy">
+        <span>© 2026 HMZSTUDIOS Edition</span>
+        <span class="foot-quip">Sıfır takipçi çerezi, bolca satır sonu karakteri ile geliştirildi.</span>
+      </div>
       <div class="footlinks">
         <a href="projects.html#releases">Sürüm notları</a>
         <a href="about.html#channels">Kanallar</a>
@@ -190,12 +221,10 @@
   </footer>
 
   <a class="to-top" href="#home" aria-label="Yukarı çık">↑</a>
-  <script src="app.js"></script>
+  <script src="app.js?v=3"></script>
   <script src="anniversary.js"></script>
-  <script src="nocturne.js"></script>
   <script src="markdown.js?v=1"></script>
   <script src="github-releases.js?v=7"></script>
   <script src="studio-intro.js"></script>
-  <script src="button-icons.js?v=1"></script>
 </body>
 </html>

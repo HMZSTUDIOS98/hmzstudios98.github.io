@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#17131d">
+  <meta name="theme-color" content="#110e18">
   <title>Hakkında &amp; Kanallar · HMZSTUDIOS</title>
   <meta name="description" content="HMZSTUDIOS hakkında bilgiler, geliştirme ilkeleri ve YouTube kanalları (HMZ2, HMZSTUDIOS, HMZ4).">
   <link rel="canonical" href="https://hmzstudios98.github.io/about.html">
@@ -12,16 +12,28 @@
   <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192x192.png?v=4">
   <link rel="icon" type="image/png" sizes="512x512" href="favicon-hmzstudios.png?v=4">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180x180.png?v=4">
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="nocturne.css">
+  <style>
+    html.intro-pending{background:#08070d;overflow:hidden}
+    html.intro-pending body>*:not(.studio-intro):not(.product-intro){opacity:0!important;visibility:hidden!important;pointer-events:none!important}
+  </style>
+  <script>
+  (function(){
+    var d=document.documentElement;
+    var marker='hmz-studio-intro';
+    var nav=performance.getEntriesByType&&performance.getEntriesByType('navigation')[0];
+    if(!window.HTMLDialogElement||!HTMLDialogElement.prototype.showModal||(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches))return;
+    if(nav&&nav.type==='back_forward')return;
+    if((!nav||nav.type!=='reload')&&window.name===marker)return;
+    d.classList.add('intro-pending');
+    setTimeout(function(){d.classList.remove('intro-pending');},6500);
+  })();
+  </script>
+  <link rel="stylesheet" href="styles.css?v=3">
   <link rel="stylesheet" href="anniversary.css">
   <link rel="stylesheet" href="lobby.css">
-  <link rel="stylesheet" href="mobile.css">
   <link rel="stylesheet" href="studio-intro.css">
-  <link rel="stylesheet" href="button-icons.css?v=1">
 </head>
 <body>
-
   <a class="skip-link" href="#main">İçeriğe atla</a>
 
   <header class="site-header">
@@ -30,7 +42,7 @@
         <img class="brand-spawn" src="assets/forsaken-spawn.webp" alt="" width="30" height="30">
         <img class="brand-logo" src="assets/hmzstudios-logo.webp" alt="HMZSTUDIOS logosu" width="800" height="447">
       </a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Menüyü aç veya kapat">☰</button>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Menüyü aç">☰</button>
       <nav class="nav" id="main-nav" aria-label="Ana gezinme">
         <a href="index.html" data-page="index.html">Ana Sayfa</a>
         <a href="projects.html" data-page="projects.html">Projeler</a>
@@ -45,16 +57,16 @@
     <section class="wrap page-hero">
       <div class="eyebrow eyebrow-pill">
         <span class="eyebrow-dot" aria-hidden="true"></span>
-        STÜDYO &amp; MEDYA // SİNYAL KAYDI
+        Stüdyo &amp; medya · Sinyal kaydı
       </div>
       <h1><span>Merakla başlar.</span><br><span>Geri bildirimle gelişir.</span></h1>
-      <p class="lead">HMZSTUDIOS’un üretim yaklaşımı, ilkeleri ve içeriklerimizi paylaştığımız YouTube kanalları.</p>
+      <p class="lead">HMZSTUDIOS’un üretim yaklaşımı, ilkeleri ve bazen gece yarısı derlenen kodların yanına eşlik eden YouTube kanallarımız.</p>
     </section>
 
     <section class="section section-alt" id="about">
       <div class="wrap about-grid">
         <div>
-          <div class="eyebrow">// HAKKINDA</div>
+          <div class="eyebrow">Hakkında</div>
           <h2>Kullanışlı araçlar.<br>Şeffaf geliştirme.</h2>
         </div>
         <div class="about-copy">
@@ -73,7 +85,7 @@
       <div class="wrap">
         <div class="section-head">
           <div>
-            <div class="eyebrow">// YAYIN KANALLARI</div>
+            <div class="eyebrow">Yayın kanalları</div>
             <h2>YouTube kanalları</h2>
           </div>
           <p class="intro">HMZ2 ana kanalımızdır. HMZSTUDIOS, HMZ2 ve HMZ4’ün çatısıdır. HMZ4 ise tamamen BFDI hayranlarına adanmış kanaldır.</p>
@@ -107,7 +119,10 @@
 
   <footer class="wrap footer">
     <div class="foot">
-      <span>© 2026 HMZSTUDIOS Edition</span>
+      <div class="foot-copy">
+        <span>© 2026 HMZSTUDIOS Edition</span>
+        <span class="foot-quip">Üç kanal, bir stüdyo ve bitmeyen yapılacaklar listesi.</span>
+      </div>
       <div class="footlinks">
         <a href="projects.html#releases">Sürüm notları</a>
         <a href="about.html#channels">Kanallar</a>
@@ -118,10 +133,8 @@
   </footer>
 
   <a class="to-top" href="#main" aria-label="Yukarı çık">↑</a>
-  <script src="app.js"></script>
+  <script src="app.js?v=3"></script>
   <script src="anniversary.js"></script>
-  <script src="nocturne.js"></script>
   <script src="studio-intro.js"></script>
-  <script src="button-icons.js?v=1"></script>
 </body>
 </html>
