@@ -94,6 +94,14 @@
     const memeBtn = showcase.querySelector('#anniversary-meme-btn');
     const portraits = [...showcase.querySelectorAll('.anniv-portrait-card')];
 
+    const storageKey = 'hmz_anniv_meme_idx:' + studio;
+    let lastIdx = -1;
+    try { lastIdx = Number(sessionStorage.getItem(storageKey)); } catch (e) {}
+    memeIndex = Math.floor(Math.random() * MEMES.length);
+    if (MEMES.length > 1 && memeIndex === lastIdx) {
+      memeIndex = (memeIndex + 1 + Math.floor(Math.random() * (MEMES.length - 1))) % MEMES.length;
+    }
+    try { sessionStorage.setItem(storageKey, String(memeIndex)); } catch (e) {}
     memeText.textContent = MEMES[memeIndex];
 
     const clearPortraits = () => {
@@ -103,6 +111,7 @@
     memeBtn.addEventListener('click', () => {
       memeIndex = (memeIndex + 1) % MEMES.length;
       clearPortraits();
+      try { sessionStorage.setItem(storageKey, String(memeIndex)); } catch (e) {}
       memeText.textContent = MEMES[memeIndex];
     });
 
