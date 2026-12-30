@@ -3,9 +3,9 @@
   const owner = 'HMZSTUDIOS98';
   const projects = ['PyVoyager', 'HMZtoHDD', 'HMZLauncher'];
   const projectLogos = {
-    PyVoyager: 'assets/pyvoyager-logo.webp',
-    HMZtoHDD: 'assets/hmztohdd-logo.webp',
-    HMZLauncher: 'assets/hmzlauncher-logo.png'
+    PyVoyager: '/assets/pyvoyager-logo.webp',
+    HMZtoHDD: '/assets/hmztohdd-logo.webp',
+    HMZLauncher: '/assets/hmzlauncher-logo.png'
   };
   const el = (tag, cls, text) => {
     const node = document.createElement(tag);

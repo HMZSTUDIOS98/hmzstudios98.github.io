@@ -46,9 +46,16 @@
       drawerMedia.addListener(handleViewportChange);
     }
 
-    const current = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
+    const normalizePath = (p) => {
+      let path = (p || '/').toLowerCase().replace(/index\.html$/, '');
+      if (!path.startsWith('/')) path = '/' + path;
+      if (!path.endsWith('/')) path += '/';
+      return path;
+    };
+    const current = normalizePath(location.pathname);
     nav.querySelectorAll('a[data-page]').forEach((link) => {
-      const isCurrent = (link.dataset.page || '').toLowerCase() === current;
+      const target = normalizePath(link.dataset.page);
+      const isCurrent = target === current;
       link.classList.toggle('active', isCurrent);
       if (isCurrent) {
         link.setAttribute('aria-current', 'page');

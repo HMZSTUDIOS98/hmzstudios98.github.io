@@ -37,9 +37,10 @@
   }
 
   function mountShowcase() {
-    const page = location.pathname.split('/').pop();
+    const normPath = (location.pathname || '/').toLowerCase().replace(/index\.html$/, '');
+    const isHome = normPath === '/' || normPath === '';
     const hero = document.querySelector('main .hero');
-    if (!hero || (page && page !== 'index.html') || showcase) return;
+    if (!hero || !isHome || showcase) return;
 
     const studio = root.dataset.studio || 'HMZSTUDIOS';
     showcase = document.createElement('section');
@@ -56,7 +57,7 @@
       <div class="anniversary-inner">
         <div class="anniversary-copy">
           <div class="anniversary-head">
-            <img class="anniv-emblem" src="assets/forsaken-spawn.webp?v=hd" alt="" width="40" height="40" aria-hidden="true">
+            <img class="anniv-emblem" src="/assets/forsaken-spawn.webp?v=hd" alt="" width="40" height="40" aria-hidden="true">
             <div>
               <p class="anniversary-date">25 Aralık · 25 Ocak</p>
               <h2 id="anniversary-title">Forsaken Yıl Dönümü Etkinliği</h2>
@@ -76,11 +77,11 @@
         </div>
         <div class="anniversary-art">
           <button type="button" class="anniv-portrait-card" data-character="twotime" aria-pressed="false">
-            <img src="assets/intro/two-time-portrait.webp" alt="Two Time">
+            <img src="/assets/intro/two-time-portrait.webp" alt="Two Time">
             <span class="anniv-portrait-label">Two Time</span>
           </button>
           <button type="button" class="anniv-portrait-card" data-character="azure" aria-pressed="false">
-            <img src="assets/intro/azure-event.webp" alt="Azure">
+            <img src="/assets/intro/azure-event.webp" alt="Azure">
             <span class="anniv-portrait-label">Azure</span>
           </button>
         </div>
